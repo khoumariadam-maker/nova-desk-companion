@@ -1,6 +1,6 @@
 # NOVA • interactive desktop companion
 
-[Open the simulator](simulator/index.html) · [Project status and validation](PROJECT_STATUS.md) · [Environment](ENVIRONMENT_REPORT.md) · [Hardware drawings](hardware/previews/) · [Firmware](firmware/README.md) · [Enclosure](mechanical/README.md)
+[Open the simulator](simulator/index.html) · [Project status and validation](PROJECT_STATUS.md) · [Hardware drawings](hardware/previews/) · [Firmware](firmware/README.md) · [Enclosure](mechanical/README.md)
 
 NOVA uses a 128 × 64 OLED, two RGB cheeks and short sounds to express ten moods in response to touch, motion, temperature and humidity. This is an ESP32-S3 bench design with an offline browser prototype. Everything here is separate from the rover. **Rev A remains an engineering draft. Hold fabrication and USB host testing pending the checks below.**
 
@@ -36,7 +36,7 @@ The generators in scripts/ overwrite their corresponding outputs. Preserve manua
 
 ## Build and test
 
-From NOVA, with the [surveyed tools](ENVIRONMENT_REPORT.md) and cached dependencies available, run the following. PlatformIO can fetch missing packages on a fresh system. Obtain approval first if installation is needed.
+From NOVA, with the tools listed in the main README and cached dependencies available, run the following. PlatformIO can fetch missing packages on a fresh system. Obtain approval first if installation is needed.
 
 ```powershell
 python scripts/sync.py

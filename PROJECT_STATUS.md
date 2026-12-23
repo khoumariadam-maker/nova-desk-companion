@@ -2,7 +2,7 @@
 
 | Track | Progress |
 |---|---|
-| Environment | Survey complete, see ENVIRONMENT_REPORT.md |
+| Environment | Survey complete |
 | Architecture | Candidate GPIO, bus and 56-reference manifest defined |
 | UX | Six offline views built. Chromium interactions and responsive layout checks passed |
 | Circuit / PCB | ERC clean. DRC has two silkscreen warnings at the antenna overhang. All named nets connected |

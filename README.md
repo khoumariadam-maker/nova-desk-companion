@@ -72,11 +72,9 @@ More detail, bring-up gates and the safety sequence before powering a real board
 
 ## How it was made
 
-The development journal ([docs/journal](docs/journal)) records that the work was done with AI coding agents (Codex) for the circuit, board and firmware, with the project owner directing it. <!-- TODO (owner): describe exactly which parts you designed, reviewed or changed yourself. -->
+This is a vibe-coded hardware project: AI coding agents (Codex) did the circuit, board and firmware work, and I directed them. The development journal is in [docs/journal](docs/journal).
 
-## What I learned
-
-TODO (owner): write your own lessons. Documented from the files: the checks repeatedly found real issues (ground islands, package clearances, rapid-tap timing, a missing function in the motion module), and "ERC/DRC clean" is not the same as "works on the bench".
+The automated checks repeatedly found real issues (ground islands, package clearances, rapid-tap timing, a missing function in the motion module), and "ERC/DRC clean" is not the same as "works on the bench".
 
 ## Known limits
 
@@ -84,4 +82,4 @@ Release blockers listed in [PROJECT_STATUS.md](PROJECT_STATUS.md): USB current a
 
 ## License
 
-TODO (owner): choose a license. No license is declared yet.
+[MIT](LICENSE)
