@@ -1,0 +1,14 @@
+# Browser laboratory
+
+Open [index.html](index.html) in a modern desktop browser. No development server, cloud account or external JavaScript is required. The navigation uses local fragments such as `#pcb` and `#states`. Only deliberate source-link clicks require the internet.
+
+- **Simulator** — tap NOVA, the inset pad or Touch. A second touch excites it and three quick taps make it angry. Hold for 1.2 s or press Hold. Release and tap again to wake it. The two recessed buttons simulate reset and bootloader entry. The boot simulation is illustrative. Actual boot requires the hardware sequence. Toggle sound with the speaker. Expand and press Esc to exit.
+- **Controls** — previews use the configured reaction duration, or 4 seconds for a resting mood, except sleeping which persists. Switch Auto off to pin a chosen expression and disable idle sleep. Direct stimuli can still change state. Auto returns to idle after reactions and initiates sleepiness at 45 s and sleep at 90 s. Failure disconnects motion and climate while the touch surface and display remain usable.
+- **PCB explorer** — choose a reference, flip the board, pick a net, toggle drawing layers and drag or wheel to inspect. Rectangular envelopes, pad shapes and drill depictions are simplified. The source is KiCad-derived placement and route data. Check actual pours, masks, courtyards and clearance in KiCad.
+- **Schematic** — drag or scroll to inspect the KiCad vector export. Use PDF to print.
+- **KiCad & case views** — open this gallery from the PCB inspector to see the front and rear KiCad renders, copper and assembly plots, and the exploded enclosure drawing. Use the selector to change drawings.
+- **Sensors** — recent sampled values, single bump, repeated shaking and fault recovery. Trace time depends on browser scheduling. Power is a visualization heuristic at 5 V. It uses assumed baseline and display currents and a term proportional to the unscaled color sum. Use the separate electrical budget for design.
+- **State machine** — click a destination, then View face. This is a live transition table. The LED triplet shows design color before the physical one-eighth brightness limit.
+- **BOM** — search value, part number, function or reference. Click a reference to highlight it on the PCB.
+
+The serial pane and sensor noise are generated locally. Browser FPS measures animation callbacks, which can slow on busy systems. The firmware has a different display scheduler. The JS model consumes the embedded copy of firmware/behavior.json and a separate renderer based on the supplied PNG. The C++ framebuffer samples are in [frames.svg](../firmware/test/frames.svg). Run `python scripts/sync.py` from NOVA after editing the JSON or parts manifest. Regenerate board.js with the PCB tools after layout changes. Run `node tests/compare.cjs` to check the shared input trace.

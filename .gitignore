@@ -1,0 +1,11 @@
+firmware/.pio/
+__pycache__/
+*.lck
+*.kicad_prl
+*-backups/
+*.log.tmp
+*.pyc
+*.o
+*.d
+debug.log
+.vscode/

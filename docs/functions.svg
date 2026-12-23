@@ -1,0 +1,70 @@
+<svg viewBox="0 0 1200 450" width="1200" height="450" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Functional flow">
+<title>Functional flow</title>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+<circle cx="1" cy="1" r="1" fill="#25303d"/>
+</pattern>
+<marker id="arrow" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto-start-reverse">
+<path d="M0 0 6 3 0 6Z" fill="#97aec1"/>
+</marker>
+<style>text{font:18px 'Segoe UI',sans-serif;fill:#e7f1f6} .t{font-size:27px;font-weight:600}.tag{font:15px Consolas,monospace;letter-spacing:1px;fill:#8befcf}.sub{font-size:15px;fill:#b5c9d9}</style>
+</defs>
+<rect width="1200" height="450" fill="#0e141d"/>
+<rect width="1200" height="450" fill="url(#grid)"/>
+<text x="40" y="47" class="t">Functional flow</text>
+<text x="1155" y="47" text-anchor="end" class="tag">NOVA   /   REV A   •   02     BEHAVIOR</text>
+<path d="M40 72H1160" stroke="#384757"/>
+<g transform="translate(40 110)">
+<rect width="240" height="82" rx="10" fill="#182431" stroke="#49586b" stroke-width="1.3"/>
+<text x="18" y="38" font-weight="600">Contact</text>
+<text x="18" y="62" class="sub">Filter and debounce</text>
+</g>
+<g transform="translate(40 218)">
+<rect width="240" height="82" rx="10" fill="#182431" stroke="#49586b" stroke-width="1.3"/>
+<text x="18" y="38" font-weight="600">Motion</text>
+<text x="18" y="62" class="sub">Acceleration and tilt</text>
+</g>
+<g transform="translate(40 326)">
+<rect width="240" height="82" rx="10" fill="#182431" stroke="#49586b" stroke-width="1.3"/>
+<text x="18" y="38" font-weight="600">Climate</text>
+<text x="18" y="62" class="sub">Temperature and RH</text>
+</g>
+<g transform="translate(880 110)">
+<rect width="280" height="82" rx="10" fill="#182431" stroke="#49586b" stroke-width="1.3"/>
+<text x="18" y="38" font-weight="600">Face engine</text>
+<text x="18" y="62" class="sub">128 × 64 framebuffer</text>
+</g>
+<g transform="translate(880 218)">
+<rect width="280" height="82" rx="10" fill="#182431" stroke="#49586b" stroke-width="1.3"/>
+<text x="18" y="38" font-weight="600">Cheek color</text>
+<text x="18" y="62" class="sub">GRB output • 1/8 level</text>
+</g>
+<g transform="translate(880 326)">
+<rect width="280" height="82" rx="10" fill="#182431" stroke="#49586b" stroke-width="1.3"/>
+<text x="18" y="38" font-weight="600">Sound sequence</text>
+<text x="18" y="62" class="sub">Short PWM chirps</text>
+</g>
+<g transform="translate(375 110)">
+<rect width="410" height="82" rx="10" fill="#182431" stroke="#49586b" stroke-width="1.3"/>
+<text x="18" y="38" font-weight="600">Event interpretation</text>
+<text x="18" y="62" class="sub">Taps, long hold, shock, tilt, idle timer</text>
+</g>
+<g transform="translate(375 218)">
+<rect width="410" height="82" rx="10" fill="#122e31" stroke="#64d6bc" stroke-width="1.3"/>
+<text x="18" y="38" font-weight="600">Emotion state machine</text>
+<text x="18" y="62" class="sub">10 states • timeouts and event priority</text>
+</g>
+<g transform="translate(375 326)">
+<rect width="410" height="82" rx="10" fill="#182431" stroke="#49586b" stroke-width="1.3"/>
+<text x="18" y="38" font-weight="600">Shared settings</text>
+<text x="18" y="62" class="sub">behavior.json → C++ and browser</text>
+</g>
+<path d="M280 151H373" fill="none" stroke="#97aec1" stroke-width="1.9" marker-end="url(#arrow)"/>
+<path d="M280 259H325V167H373" fill="none" stroke="#97aec1" stroke-width="1.9" marker-end="url(#arrow)"/>
+<path d="M280 367H345V183H373" fill="none" stroke="#97aec1" stroke-width="1.9" marker-end="url(#arrow)"/>
+<path d="M580 192V216" fill="none" stroke="#97aec1" stroke-width="1.9" marker-end="url(#arrow)"/>
+<path d="M580 326V302" fill="none" stroke="#97aec1" stroke-width="1.9" marker-end="url(#arrow)"/>
+<path d="M785 259H878" fill="none" stroke="#97aec1" stroke-width="1.9" marker-end="url(#arrow)"/>
+<path d="M785 243H830V151H878" fill="none" stroke="#97aec1" stroke-width="1.9" marker-end="url(#arrow)"/>
+<path d="M785 275H830V367H878" fill="none" stroke="#97aec1" stroke-width="1.9" marker-end="url(#arrow)"/>
+</svg>

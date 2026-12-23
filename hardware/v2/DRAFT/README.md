@@ -1,0 +1,3 @@
+# Engineering plots only • HOLD
+
+Do not submit these files for fabrication. The Rev B bench carrier requires electrical, thermal, signal-integrity, assembly and mechanical review. No battery charging or motor distribution circuit is fitted. Placement includes through-hole parts and alternatives. Decide local versus remote cheeks and header population before preparing a job. See [the design review](../../../docs/v2/HARDWARE.md).

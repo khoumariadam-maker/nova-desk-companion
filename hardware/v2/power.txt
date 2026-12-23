@@ -1,0 +1,15 @@
+Assumed current (mA). 5 V source, 3.3 V LDO. No hardware measurements.
+Name | LDO mA | carrier mA | external mA | 5 V equiv mW | LDO heat mW
+Active | 146 | 166 | 0 | 830 | 248
+Interactive | 246 | 266 | 400 | 3330 | 418
+Stress | 540 | 667 | 2100 | 13835 | 918
+Mode | load mW | net battery mW (negative = charge) | hypothetical hours at 2 Ah, 3.7 V, 80% usable, 85% conversion, zero activity increment
+Active | 830 | 976.47 | 6.06
+Interactive | 3330 | 3917.65 | 1.51
+Standby | 240 | 282.35 | 20.97
+Light sleep | 65 | 76.47 | 77.42
+Deep sleep | 5 | 5.88 | 1006.40
+Charging | 830 | -823.53 | charging
+Low battery | 380 | 447.06 | 13.24
+Critical battery | 20 | 23.53 | 251.60
+Checked 8 mode calculations and the default active increment.

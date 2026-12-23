@@ -1,0 +1,7 @@
+KiCad geometry-only import and re-export
+STEP file 'D:/car-rover/NOVATEST/NOVA/mechanical/v2/__pycache__/translated.step' created.
+
+Export time 9.979 s
+
+Source solids 13. Re-export solids 13.
+With Rev B PCB, 118 solid definitions in the assembly STEP.

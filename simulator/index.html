@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOVA · Device lab</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="explore.css">
+</head>
+<body>
+<header>
+ <div class="brand"><svg width="39" height="34" viewBox="0 0 42 36"><path fill="currentColor" d="M18.5 3a2.6 2.6 0 1 1 4.8 1.4L22 6v3h7q9 0 9 9v7q0 8-9 8H13q-9 0-9-8v-7q0-9 9-9h7V6Z"/><path d="M10 21q0-7 7-7h8q7 0 7 7t-7 7h-8q-7 0-7-7" fill="#101211"/><path stroke="currentColor" stroke-width="3.6" stroke-linecap="round" d="M16.5 19v4m9-4v4M1.8 19v5M40.2 19v5"/></svg>
+ <svg width="92" height="22" viewBox="0 0 96 22" aria-label="NOVA"><path fill="white" fill-rule="evenodd" d="M0 21V1h5l11.8 12.6V1h5.4v20h-5.1L5.4 8.4V21ZM35 1h6q9 0 9 9v2q0 9-9 9h-6q-9 0-9-9v-2q0-9 9-9m.5 4.8q-3.9 0-3.9 4.2v2q0 4.2 3.9 4.2h5q3.9 0 3.9-4.2v-2q0-4.2-3.9-4.2ZM50 1h6.5l7.3 14 7-14h6.1L66.5 21h-5.6ZM71 21 82 1h5.5L98 21h-6.4L84.5 7l-7 14Z"/></svg></div>
+ <nav aria-label="Workspace"></nav>
+ <div class="tools"><span class="online"><i></i>Live</span><button data-i="muted" id="sound" title="Enable sound" aria-label="Enable sound" aria-pressed="false"></button><button id="reset" data-i="reset" title="Reset device" aria-label="Reset device"></button></div>
+</header>
+<main>
+<section id="home" class="view">
+ <div class="primary">
+  <div id="stage" class="box grid">
+   <div class="stageHead"><div class="pill"><i></i><strong id="emotion">Idle</strong></div><span class="mono" id="fps">— FPS</span><div class="tools"><button id="grid" aria-pressed="true" title="Toggle grid" aria-label="Toggle grid" data-i="grid"></button><button id="expand" title="Expand view" aria-label="Expand view" data-i="expand"></button></div></div>
+   <div class="scene">
+    <div class="product">
+     <div class="shade"></div>
+     <div class="device">
+      <div class="foot left"></div><div class="foot right"></div>
+      <div class="enclosure">
+       <div class="shell"></div>
+       <button id="pad" aria-label="Touch pad, hold to sleep" title="Touch or hold to sleep"><span data-i="finger"></span></button>
+       <div class="rim"><div class="glass">
+        <canvas id="face" width="768" height="384"></canvas>
+        <span class="cheek left"></span><span class="cheek right"></span>
+       </div></div>
+       <div class="imprint"><span>NOVA</span></div>
+       <button class="physical" id="rst" title="Reset" aria-label="Physical reset"></button>
+       <button class="physical" id="boot" title="Boot · press again to resume" aria-label="Physical boot"></button>
+       <div class="powerLight"></div>
+      </div>
+     </div>
+    </div>
+   </div>
+   <div class="actions">
+    <button id="tap" class="accent" title="Press or hold" data-i="finger">Touch</button>
+    <button id="hold" data-i="hold">Hold</button>
+    <button id="shake" data-i="shake">Shake</button>
+    <button id="tiltL" data-i="left">Tilt left</button>
+    <button id="tiltR" data-i="right">Tilt right</button>
+   </div>
+  </div>
+  <section class="box telemetry">
+   <h2 data-i="pulse">Live telemetry<button class="link" id="more">All sensors <span data-i="arrow"></span></button></h2>
+   <div class="readings">
+    <div><label>Accelerometer <small>g</small></label><div class="axis"><span>X <b id="ax"></b></span><span>Y <b id="ay"></b></span><span>Z <b id="az"></b></span></div><canvas class="trace" id="motion" width="640" height="90"></canvas></div>
+    <div><label>Touch</label><strong id="touchReading">Released</strong><div id="touchBar"></div></div>
+    <div><label>RGB cheeks</label><strong id="rgb"></strong><div class="swatches"></div></div>
+    <div><label>Est. power</label><strong id="power"></strong><canvas class="trace" id="watts" width="320" height="90"></canvas></div>
+   </div>
+  </section>
+ </div>
+ <aside>
+  <section class="box control">
+   <h2 data-i="sliders">Controls<label class="switch">Auto <input id="auto" type="checkbox" role="switch" checked aria-label="Automatic behavior"></label></h2>
+   <div class="block"><h3>Emotion</h3><div id="choices"></div></div>
+   <div class="block env"><h3>Environment</h3>
+    <label for="temp" data-i="thermo">Temperature<output id="tempOut"></output></label>
+    <input type="range" min="-5" max="45" step="1" value="24" id="temp">
+    <label for="rh" data-i="drop">Humidity<output id="rhOut"></output></label>
+    <input type="range" min="0" max="100" value="48" id="rh">
+    <label class="switch failure" data-i="failure">Simulate sensor failure<input type="checkbox" id="fault" role="switch"></label>
+   </div>
+  </section>
+  <section class="box logs">
+   <h2><button id="events" data-i="history" class="on">Event log</button><button id="serial" data-i="terminal">Serial</button><button id="clear" title="Clear active history" aria-label="Clear active history" data-i="trash"></button></h2>
+   <div class="lines" tabindex="0" role="log"></div>
+  </section>
+ </aside>
+</section>
+<section id="pcb" class="box view secondary" hidden></section>
+<section id="schematic" class="box view secondary" hidden></section>
+<section id="sensors" class="box view secondary" hidden></section>
+<section id="states" class="box view secondary" hidden></section>
+<section id="bom" class="box view secondary" hidden></section>
+</main>
+<script src="data.js"></script><script src="board.js"></script><script src="engine.js"></script><script src="app.js"></script><script src="explore.js"></script>
+</body></html>

@@ -1,0 +1,52 @@
+D:/KiCad/bin/kicad-cli.exe pcb export pos --format csv --units mm --side both --smd-only --output hardware/manufacturing/DRAFT/placement.csv hardware/kicad/NOVA.kicad_pcb 01:10:34: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+01:10:34: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+Wrote position data to 'hardware\manufacturing\DRAFT\placement.csv'.
+ Exit 0
+D:/KiCad/bin/kicad-cli.exe pcb export drill --format excellon --excellon-separate-th --output hardware/manufacturing/DRAFT/ hardware/kicad/NOVA.kicad_pcb 01:10:33: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+01:10:33: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+Created file 'hardware\manufacturing\DRAFT\NOVA-PTH.drl'
+Created file 'hardware\manufacturing\DRAFT\NOVA-NPTH.drl'
+Done.
+ Exit 0
+D:/KiCad/bin/kicad-cli.exe pcb export gerbers --output hardware/manufacturing/DRAFT/ --no-protel-ext --subtract-soldermask --layers F.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,F.Paste,B.Paste,Edge.Cuts hardware/kicad/NOVA.kicad_pcb 01:10:34: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+01:10:34: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+Plotted to 'hardware\manufacturing\DRAFT\NOVA-F_Cu.gbr'.
+Plotted to 'hardware\manufacturing\DRAFT\NOVA-B_Cu.gbr'.
+Plotted to 'hardware\manufacturing\DRAFT\NOVA-F_Paste.gbr'.
+Plotted to 'hardware\manufacturing\DRAFT\NOVA-B_Paste.gbr'.
+Plotted to 'hardware\manufacturing\DRAFT\NOVA-F_Silkscreen.gbr'.
+Plotted to 'hardware\manufacturing\DRAFT\NOVA-B_Silkscreen.gbr'.
+Plotted to 'hardware\manufacturing\DRAFT\NOVA-F_Mask.gbr'.
+Plotted to 'hardware\manufacturing\DRAFT\NOVA-B_Mask.gbr'.
+Plotted to 'hardware\manufacturing\DRAFT\NOVA-Edge_Cuts.gbr'.
+ Exit 0
+D:/KiCad/bin/kicad-cli.exe pcb export svg --mode-single --page-size-mode 2 --exclude-drawing-sheet --layers F.Cu,Edge.Cuts --output hardware/previews/pcb-front-copper.svg hardware/kicad/NOVA.kicad_pcb 01:10:50: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+01:10:50: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+Plotted to 'hardware\previews\pcb-front-copper.svg'.
+Done.
+ Exit 0
+D:/KiCad/bin/kicad-cli.exe pcb export svg --mode-single --page-size-mode 2 --exclude-drawing-sheet --layers F.Mask,F.Silkscreen,Edge.Cuts --output hardware/previews/pcb-front.svg hardware/kicad/NOVA.kicad_pcb 01:10:43: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+01:10:43: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+Plotted to 'hardware\previews\pcb-front.svg'.
+Done.
+ Exit 0
+D:/KiCad/bin/kicad-cli.exe pcb export svg --mode-single --page-size-mode 2 --exclude-drawing-sheet --layers F.Fab,Edge.Cuts --output hardware/previews/pcb-front-assembly.svg hardware/kicad/NOVA.kicad_pcb 01:10:56: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+01:10:56: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+Plotted to 'hardware\previews\pcb-front-assembly.svg'.
+Done.
+ Exit 0
+D:/KiCad/bin/kicad-cli.exe pcb export svg --mode-single --page-size-mode 2 --exclude-drawing-sheet --layers B.Mask,B.Silkscreen,Edge.Cuts --mirror --output hardware/previews/pcb-back.svg hardware/kicad/NOVA.kicad_pcb 01:11:06: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+01:11:06: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+Plotted to 'hardware\previews\pcb-back.svg'.
+Done.
+ Exit 0
+D:/KiCad/bin/kicad-cli.exe pcb export svg --mode-single --page-size-mode 2 --exclude-drawing-sheet --layers B.Cu,Edge.Cuts --mirror --output hardware/previews/pcb-back-copper.svg hardware/kicad/NOVA.kicad_pcb 01:11:06: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+01:11:06: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+Plotted to 'hardware\previews\pcb-back-copper.svg'.
+Done.
+ Exit 0
+D:/KiCad/bin/kicad-cli.exe pcb export svg --mode-single --page-size-mode 2 --exclude-drawing-sheet --layers B.Fab,Edge.Cuts --mirror --output hardware/previews/pcb-back-assembly.svg hardware/kicad/NOVA.kicad_pcb 01:11:09: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+01:11:09: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+Plotted to 'hardware\previews\pcb-back-assembly.svg'.
+Done.
+ Exit 0

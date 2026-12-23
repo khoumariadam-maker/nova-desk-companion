@@ -1,0 +1,870 @@
+[
+  {
+    "ref": "U1",
+    "value": "ESP32-S3-WROOM-1",
+    "footprint": "RF_Module:ESP32-S3-WROOM-1",
+    "mpn": "ESP32-S3-WROOM-1-N16R8",
+    "url": "https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+    "description": "16 MB flash, 8 MB octal PSRAM, PCB antenna",
+    "pins": {
+      "1": "GND",
+      "2": "+3V3",
+      "3": "EN",
+      "4": "TOUCH",
+      "5": "PAN",
+      "6": "TILT",
+      "7": "BCLK",
+      "8": "WS",
+      "9": "RGB",
+      "10": "PIEZO",
+      "11": "MIC_DATA",
+      "12": "SDA",
+      "13": "ESP_D-",
+      "14": "ESP_D+",
+      "15": null,
+      "16": null,
+      "17": "SCL",
+      "18": "D0",
+      "19": "D1",
+      "20": "D2",
+      "21": "D3",
+      "22": "D4",
+      "23": "AMP_DATA",
+      "24": "D5",
+      "25": "D6",
+      "26": null,
+      "27": "BOOT",
+      "28": null,
+      "29": null,
+      "30": null,
+      "31": "D7",
+      "32": "PCLK",
+      "33": "HREF",
+      "34": "VSYNC",
+      "35": "XCLK",
+      "36": "RXD0",
+      "37": "TXD0",
+      "38": "SIOC",
+      "39": "SIOD",
+      "40": "GND",
+      "41": "GND"
+    }
+  },
+  {
+    "ref": "U2",
+    "value": "LDL1117-3.3",
+    "footprint": "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+    "mpn": "LDL1117S33R",
+    "url": "https://www.st.com/resource/en/datasheet/ldl1117.pdf",
+    "description": "3.3 V linear regulator",
+    "pins": {
+      "1": "GND",
+      "2": "+3V3",
+      "3": "+5V"
+    }
+  },
+  {
+    "ref": "U3",
+    "value": "USBLC6-2",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "mpn": "USBLC6-2SC6",
+    "url": "https://www.st.com/resource/en/datasheet/usblc6-2.pdf",
+    "description": "USB transient suppression",
+    "pins": {
+      "1": "USB_D-",
+      "2": "GND",
+      "3": "USB_D+",
+      "4": "USB_D+",
+      "5": "VBUS",
+      "6": "USB_D-"
+    }
+  },
+  {
+    "ref": "U4",
+    "value": "MPU-6050",
+    "footprint": "Sensor_Motion:InvenSense_QFN-24_4x4mm_P0.5mm",
+    "mpn": "MPU-6050",
+    "url": "https://download.mikroe.com/documents/datasheets/MPU_6050.pdf",
+    "description": "6-axis inertial sensor",
+    "pins": {
+      "1": "GND",
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": null,
+      "6": null,
+      "7": null,
+      "8": "+3V3",
+      "9": "GND",
+      "10": "REGOUT",
+      "11": "GND",
+      "12": null,
+      "13": "+3V3",
+      "14": null,
+      "15": null,
+      "16": null,
+      "17": null,
+      "18": "GND",
+      "19": null,
+      "20": "CPOUT",
+      "21": null,
+      "22": null,
+      "23": "SCL",
+      "24": "SDA"
+    }
+  },
+  {
+    "ref": "U5",
+    "value": "BME280",
+    "footprint": "Package_LGA:Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering",
+    "mpn": "BME280",
+    "url": "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf",
+    "description": "Temperature, humidity and pressure",
+    "pins": {
+      "1": "GND",
+      "2": "+3V3",
+      "3": "SDA",
+      "4": "SCL",
+      "5": "GND",
+      "6": "+3V3",
+      "7": "GND",
+      "8": "+3V3"
+    }
+  },
+  {
+    "ref": "U6",
+    "value": "74AHCT1G125",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+    "mpn": "SN74AHCT1G125DBVR",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74ahct1g125.pdf",
+    "description": "5 V logic buffer",
+    "pins": {
+      "1": "GND",
+      "2": "RGB",
+      "3": "GND",
+      "4": "RGB_5V",
+      "5": "+5V"
+    }
+  },
+  {
+    "ref": "J1",
+    "value": "USB-C 2.0",
+    "footprint": "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
+    "mpn": "USB4105-GF-A",
+    "url": "https://gct.co/connector/usb4105",
+    "description": "USB-C sink and native USB",
+    "pins": {
+      "A1": "GND",
+      "A4": "VBUS",
+      "A5": "CC1",
+      "A6": "USB_D+",
+      "A7": "USB_D-",
+      "A8": null,
+      "A9": "VBUS",
+      "A12": "GND",
+      "B1": "GND",
+      "B4": "VBUS",
+      "B5": "CC2",
+      "B6": "USB_D+",
+      "B7": "USB_D-",
+      "B8": null,
+      "B9": "VBUS",
+      "B12": "GND",
+      "SH": "GND"
+    }
+  },
+  {
+    "ref": "J2",
+    "value": "OLED 128x64",
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+    "mpn": "SSD1306 module TBD",
+    "url": "https://cdn-shop.adafruit.com/datasheets/SSD1306.pdf",
+    "description": "SSD1306 3.3 V I2C module, GND first, 0x3C",
+    "pins": {
+      "1": "GND",
+      "2": "+3V3",
+      "3": "SCL",
+      "4": "SDA"
+    }
+  },
+  {
+    "ref": "F1",
+    "value": "0.75A PTC",
+    "footprint": "Fuse:Fuse_1206_3216Metric",
+    "mpn": "1206L075/16WR",
+    "url": "https://www.littelfuse.com/assetdocs/resettable-ptcs-1206l-datasheet?assetguid=2b6a1515-d4ee-4c83-8bd4-152b4901b8f5",
+    "description": "Resettable overcurrent protection",
+    "pins": {
+      "1": "VBUS",
+      "2": "+5V"
+    }
+  },
+  {
+    "ref": "D1",
+    "value": "WS2812B",
+    "footprint": "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm",
+    "mpn": "WS2812B",
+    "url": "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf",
+    "description": "Addressable cheek 1",
+    "pins": {
+      "1": "+5V",
+      "2": "RGB_LINK",
+      "3": "GND",
+      "4": "RGB_IN"
+    }
+  },
+  {
+    "ref": "D2",
+    "value": "WS2812B",
+    "footprint": "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm",
+    "mpn": "WS2812B",
+    "url": "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf",
+    "description": "Addressable cheek 2",
+    "pins": {
+      "1": "+5V",
+      "2": null,
+      "3": "GND",
+      "4": "RGB_LINK"
+    }
+  },
+  {
+    "ref": "D3",
+    "value": "PWR / green",
+    "footprint": "LED_SMD:LED_0603_1608Metric",
+    "mpn": "AP1608SGC",
+    "url": "https://www.kingbrightusa.com/product.asp?catalog_name=LED&product_id=AP1608SGC",
+    "description": "3.3 V indication",
+    "pins": {
+      "1": "GND",
+      "2": "PWR_LED"
+    }
+  },
+  {
+    "ref": "BZ1",
+    "value": "Piezo",
+    "footprint": "Buzzer_Beeper:Buzzer_Murata_PKMCS0909E",
+    "mpn": "PKMCS0909E4000-R1",
+    "url": "https://www.murata.com/en-global/support/faqs/sound/sounder/char/sch0003",
+    "description": "Passive piezo transducer",
+    "pins": {
+      "1": "BUZZ",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "SW1",
+    "value": "RESET",
+    "footprint": "Button_Switch_SMD:SW_SPST_B3U-1000P",
+    "mpn": "B3U-1000P",
+    "url": "https://components.omron.com/us-en/products/switches/B3U",
+    "description": "Momentary normally open",
+    "pins": {
+      "1": "EN",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "SW2",
+    "value": "BOOT",
+    "footprint": "Button_Switch_SMD:SW_SPST_B3U-1000P",
+    "mpn": "B3U-1000P",
+    "url": "https://components.omron.com/us-en/products/switches/B3U",
+    "description": "Momentary normally open",
+    "pins": {
+      "1": "BOOT",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "E1",
+    "value": "Touch",
+    "footprint": "NOVA:Touch",
+    "mpn": "",
+    "url": "",
+    "description": "Insulated copper electrode",
+    "pins": {
+      "1": "PAD"
+    }
+  },
+  {
+    "ref": "R1",
+    "value": "5.1k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "Type-C Rd / 1% 0.1 W",
+    "pins": {
+      "1": "CC1",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "R2",
+    "value": "5.1k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "Type-C Rd / 1% 0.1 W",
+    "pins": {
+      "1": "CC2",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "R3",
+    "value": "22",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "USB series / 1% 0.1 W",
+    "pins": {
+      "1": "USB_D-",
+      "2": "ESP_D-"
+    }
+  },
+  {
+    "ref": "R4",
+    "value": "22",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "USB series / 1% 0.1 W",
+    "pins": {
+      "1": "USB_D+",
+      "2": "ESP_D+"
+    }
+  },
+  {
+    "ref": "R5",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "Enable pull-up / 1% 0.1 W",
+    "pins": {
+      "1": "+3V3",
+      "2": "EN"
+    }
+  },
+  {
+    "ref": "R6",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "Boot pull-up / 1% 0.1 W",
+    "pins": {
+      "1": "+3V3",
+      "2": "BOOT"
+    }
+  },
+  {
+    "ref": "R7",
+    "value": "2.2k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "Bus pull-up / 1% 0.1 W",
+    "pins": {
+      "1": "+3V3",
+      "2": "SDA"
+    }
+  },
+  {
+    "ref": "R8",
+    "value": "2.2k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "Bus pull-up / 1% 0.1 W",
+    "pins": {
+      "1": "+3V3",
+      "2": "SCL"
+    }
+  },
+  {
+    "ref": "R9",
+    "value": "510",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "Touch series / 1% 0.1 W",
+    "pins": {
+      "1": "TOUCH",
+      "2": "PAD"
+    }
+  },
+  {
+    "ref": "R10",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "RGB reset bias / 1% 0.1 W",
+    "pins": {
+      "1": "RGB",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "R11",
+    "value": "100",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "RGB termination / 1% 0.1 W",
+    "pins": {
+      "1": "RGB_5V",
+      "2": "RGB_IN"
+    }
+  },
+  {
+    "ref": "R12",
+    "value": "330",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "Piezo current limit / 1% 0.1 W",
+    "pins": {
+      "1": "PIEZO",
+      "2": "BUZZ"
+    }
+  },
+  {
+    "ref": "R13",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "Piezo bleed / 1% 0.1 W",
+    "pins": {
+      "1": "BUZZ",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "R14",
+    "value": "1k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "LED current limit / 1% 0.1 W",
+    "pins": {
+      "1": "+3V3",
+      "2": "PWR_LED"
+    }
+  },
+  {
+    "ref": "C1",
+    "value": "2.2u",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "url": "",
+    "description": "U2 input / X7R 10 V 10%",
+    "pins": {
+      "1": "+5V",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "C2",
+    "value": "10u",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "url": "",
+    "description": "U2 output / X7R 10 V 10%",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "C3",
+    "value": "10u",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "mpn": "",
+    "url": "",
+    "description": "U1 bulk / X7R 10 V 10%",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "C4",
+    "value": "100n",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "U1 bypass / X7R 10 V 10%",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "C5",
+    "value": "1u",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "Enable delay / X7R 10 V 10%",
+    "pins": {
+      "1": "EN",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "C6",
+    "value": "100n",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "U4 VDD / X7R 10 V 10%",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "C7",
+    "value": "10n",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "U4 VLOGIC / X7R 10 V 10%",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "C8",
+    "value": "100n",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "U4 regulator / X7R 10 V 10%",
+    "pins": {
+      "1": "REGOUT",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "C9",
+    "value": "2.2n",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "U4 charge pump / X7R 50 V 10%",
+    "pins": {
+      "1": "CPOUT",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "C10",
+    "value": "100n",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "U5 VDD / X7R 10 V 10%",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "C11",
+    "value": "100n",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "U5 VDDIO / X7R 10 V 10%",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "C12",
+    "value": "100n",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "U6 bypass / X7R 10 V 10%",
+    "pins": {
+      "1": "+5V",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "C13",
+    "value": "100n",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "D1 bypass / X7R 10 V 10%",
+    "pins": {
+      "1": "+5V",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "C14",
+    "value": "100n",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "D2 bypass / X7R 10 V 10%",
+    "pins": {
+      "1": "+5V",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "C15",
+    "value": "100n",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "J2 bypass / X7R 10 V 10%",
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "TP1",
+    "value": "GND",
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "url": "",
+    "description": "Probe pad",
+    "pins": {
+      "1": "GND"
+    }
+  },
+  {
+    "ref": "TP2",
+    "value": "+3V3",
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "url": "",
+    "description": "Probe pad",
+    "pins": {
+      "1": "+3V3"
+    }
+  },
+  {
+    "ref": "TP3",
+    "value": "+5V",
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "url": "",
+    "description": "Probe pad",
+    "pins": {
+      "1": "+5V"
+    }
+  },
+  {
+    "ref": "TP4",
+    "value": "RXD0",
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "url": "",
+    "description": "Probe pad",
+    "pins": {
+      "1": "RXD0"
+    }
+  },
+  {
+    "ref": "TP5",
+    "value": "TXD0",
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "url": "",
+    "description": "Probe pad",
+    "pins": {
+      "1": "TXD0"
+    }
+  },
+  {
+    "ref": "TP6",
+    "value": "SDA",
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "url": "",
+    "description": "Probe pad",
+    "pins": {
+      "1": "SDA"
+    }
+  },
+  {
+    "ref": "TP7",
+    "value": "SCL",
+    "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+    "mpn": "",
+    "url": "",
+    "description": "Probe pad",
+    "pins": {
+      "1": "SCL"
+    }
+  },
+  {
+    "ref": "H1",
+    "value": "M2",
+    "footprint": "MountingHole:MountingHole_2.2mm_M2",
+    "mpn": "",
+    "url": "",
+    "description": "Non-plated mounting hole",
+    "pins": {}
+  },
+  {
+    "ref": "H2",
+    "value": "M2",
+    "footprint": "MountingHole:MountingHole_2.2mm_M2",
+    "mpn": "",
+    "url": "",
+    "description": "Non-plated mounting hole",
+    "pins": {}
+  },
+  {
+    "ref": "H3",
+    "value": "M2",
+    "footprint": "MountingHole:MountingHole_2.2mm_M2",
+    "mpn": "",
+    "url": "",
+    "description": "Non-plated mounting hole",
+    "pins": {}
+  },
+  {
+    "ref": "H4",
+    "value": "M2",
+    "footprint": "MountingHole:MountingHole_2.2mm_M2",
+    "mpn": "",
+    "url": "",
+    "description": "Non-plated mounting hole",
+    "pins": {}
+  },
+  {
+    "ref": "J3",
+    "value": "CAM CTRL",
+    "mpn": "M50-3531042",
+    "footprint": "Connector_PinHeader_1.27mm:PinHeader_1x10_P1.27mm_Vertical",
+    "description": "3.3 V DVP adapter with SCCB pull-ups",
+    "url": "https://cdn.harwin.com/pdfs/Harwin_PC_PCB_Connectors.pdf#page=25",
+    "pins": {
+      "1": "SIOD",
+      "2": "SIOC",
+      "3": "GND",
+      "4": "XCLK",
+      "5": "VSYNC",
+      "6": "HREF",
+      "7": "PCLK",
+      "8": "GND",
+      "9": "D7",
+      "10": "+3V3"
+    }
+  },
+  {
+    "ref": "J4",
+    "value": "CAM DATA",
+    "mpn": "M50-3531042",
+    "footprint": "Connector_PinHeader_1.27mm:PinHeader_1x10_P1.27mm_Vertical",
+    "description": "3.3 V DVP adapter, D0 is least significant",
+    "url": "https://cdn.harwin.com/pdfs/Harwin_PC_PCB_Connectors.pdf#page=25",
+    "pins": {
+      "1": "D6",
+      "2": "D5",
+      "3": "GND",
+      "4": "D4",
+      "5": "D3",
+      "6": "D2",
+      "7": "D1",
+      "8": "D0",
+      "9": "GND",
+      "10": "GND"
+    }
+  },
+  {
+    "ref": "J5",
+    "value": "AUDIO",
+    "mpn": "M50-3530642",
+    "footprint": "Connector_PinHeader_1.27mm:PinHeader_1x06_P1.27mm_Vertical",
+    "description": "3.3 V I2S mic, amp needs separate power and common return",
+    "url": "https://cdn.harwin.com/pdfs/Harwin_PC_PCB_Connectors.pdf#page=25",
+    "pins": {
+      "1": "GND",
+      "2": "BCLK",
+      "3": "WS",
+      "4": "MIC_DATA",
+      "5": "AMP_DATA",
+      "6": "+3V3"
+    }
+  },
+  {
+    "ref": "J6",
+    "value": "SERVO CTRL",
+    "mpn": "",
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+    "description": "Signal only to external inhibited servo buffer. No direct servo connection.",
+    "url": "",
+    "pins": {
+      "1": "GND",
+      "2": "PAN",
+      "3": "TILT"
+    }
+  },
+  {
+    "ref": "J7",
+    "value": "AUX I2C",
+    "mpn": "",
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+    "description": "3.3 V sensor chain, verify module pull-ups",
+    "url": "",
+    "pins": {
+      "1": "GND",
+      "2": "+3V3",
+      "3": "SCL",
+      "4": "SDA"
+    }
+  },
+  {
+    "ref": "J8",
+    "value": "CHEEKS",
+    "mpn": "",
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+    "description": "Remote pixels replace D1 and D2. Observe 5 V source restrictions.",
+    "url": "",
+    "pins": {
+      "1": "GND",
+      "2": "+5V",
+      "3": "RGB_IN"
+    }
+  },
+  {
+    "ref": "R15",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "Weak bias, external hardware inhibit mandatory",
+    "pins": {
+      "1": "PAN",
+      "2": "GND"
+    }
+  },
+  {
+    "ref": "R16",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "mpn": "",
+    "url": "",
+    "description": "Weak bias, external hardware inhibit mandatory",
+    "pins": {
+      "1": "TILT",
+      "2": "GND"
+    }
+  }
+]

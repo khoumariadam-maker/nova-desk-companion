@@ -1,0 +1,65 @@
+ref,qty,value,mpn,footprint,description,url
+U1,1,ESP32-S3-WROOM-1,ESP32-S3-WROOM-1-N16R8,RF_Module:ESP32-S3-WROOM-1,"16 MB flash, 8 MB octal PSRAM, PCB antenna",https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf
+U2,1,LDL1117-3.3,LDL1117S33R,Package_TO_SOT_SMD:SOT-223-3_TabPin2,3.3 V linear regulator,https://www.st.com/resource/en/datasheet/ldl1117.pdf
+U3,1,USBLC6-2,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,USB transient suppression,https://www.st.com/resource/en/datasheet/usblc6-2.pdf
+U4,1,MPU-6050,MPU-6050,Sensor_Motion:InvenSense_QFN-24_4x4mm_P0.5mm,6-axis inertial sensor,https://download.mikroe.com/documents/datasheets/MPU_6050.pdf
+U5,1,BME280,BME280,Package_LGA:Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering,"Temperature, humidity and pressure",https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf
+U6,1,74AHCT1G125,SN74AHCT1G125DBVR,Package_TO_SOT_SMD:SOT-23-5,5 V logic buffer,https://www.ti.com/lit/ds/symlink/sn74ahct1g125.pdf
+J1,1,USB-C 2.0,USB4105-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,USB-C sink and native USB,https://gct.co/connector/usb4105
+J2,1,OLED 128x64,SSD1306 module TBD,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,"SSD1306 3.3 V I2C module, GND first, 0x3C",https://cdn-shop.adafruit.com/datasheets/SSD1306.pdf
+F1,1,0.75A PTC,1206L075/16WR,Fuse:Fuse_1206_3216Metric,Resettable overcurrent protection,https://www.littelfuse.com/assetdocs/resettable-ptcs-1206l-datasheet?assetguid=2b6a1515-d4ee-4c83-8bd4-152b4901b8f5
+D1,1,WS2812B,WS2812B,LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm,Addressable cheek 1,https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf
+D2,1,WS2812B,WS2812B,LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm,Addressable cheek 2,https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf
+D3,1,PWR / green,AP1608SGC,LED_SMD:LED_0603_1608Metric,3.3 V indication,https://www.kingbrightusa.com/product.asp?catalog_name=LED&product_id=AP1608SGC
+BZ1,1,Piezo,PKMCS0909E4000-R1,Buzzer_Beeper:Buzzer_Murata_PKMCS0909E,Passive piezo transducer,https://www.murata.com/en-global/support/faqs/sound/sounder/char/sch0003
+SW1,1,RESET,B3U-1000P,Button_Switch_SMD:SW_SPST_B3U-1000P,Momentary normally open,https://components.omron.com/us-en/products/switches/B3U
+SW2,1,BOOT,B3U-1000P,Button_Switch_SMD:SW_SPST_B3U-1000P,Momentary normally open,https://components.omron.com/us-en/products/switches/B3U
+E1,0,Touch,,NOVA:Touch,Insulated copper electrode,
+R1,1,5.1k,,Resistor_SMD:R_0603_1608Metric,Type-C Rd / 1% 0.1 W,
+R2,1,5.1k,,Resistor_SMD:R_0603_1608Metric,Type-C Rd / 1% 0.1 W,
+R3,1,22,,Resistor_SMD:R_0603_1608Metric,USB series / 1% 0.1 W,
+R4,1,22,,Resistor_SMD:R_0603_1608Metric,USB series / 1% 0.1 W,
+R5,1,10k,,Resistor_SMD:R_0603_1608Metric,Enable pull-up / 1% 0.1 W,
+R6,1,10k,,Resistor_SMD:R_0603_1608Metric,Boot pull-up / 1% 0.1 W,
+R7,1,2.2k,,Resistor_SMD:R_0603_1608Metric,Bus pull-up / 1% 0.1 W,
+R8,1,2.2k,,Resistor_SMD:R_0603_1608Metric,Bus pull-up / 1% 0.1 W,
+R9,1,510,,Resistor_SMD:R_0603_1608Metric,Touch series / 1% 0.1 W,
+R10,1,100k,,Resistor_SMD:R_0603_1608Metric,RGB reset bias / 1% 0.1 W,
+R11,1,100,,Resistor_SMD:R_0603_1608Metric,RGB termination / 1% 0.1 W,
+R12,1,330,,Resistor_SMD:R_0603_1608Metric,Piezo current limit / 1% 0.1 W,
+R13,1,100k,,Resistor_SMD:R_0603_1608Metric,Piezo bleed / 1% 0.1 W,
+R14,1,1k,,Resistor_SMD:R_0603_1608Metric,LED current limit / 1% 0.1 W,
+C1,1,2.2u,,Capacitor_SMD:C_0805_2012Metric,U2 input / X7R 10 V 10%,
+C2,1,10u,,Capacitor_SMD:C_0805_2012Metric,U2 output / X7R 10 V 10%,
+C3,1,10u,,Capacitor_SMD:C_0805_2012Metric,U1 bulk / X7R 10 V 10%,
+C4,1,100n,,Capacitor_SMD:C_0603_1608Metric,U1 bypass / X7R 10 V 10%,
+C5,1,1u,,Capacitor_SMD:C_0603_1608Metric,Enable delay / X7R 10 V 10%,
+C6,1,100n,,Capacitor_SMD:C_0603_1608Metric,U4 VDD / X7R 10 V 10%,
+C7,1,10n,,Capacitor_SMD:C_0603_1608Metric,U4 VLOGIC / X7R 10 V 10%,
+C8,1,100n,,Capacitor_SMD:C_0603_1608Metric,U4 regulator / X7R 10 V 10%,
+C9,1,2.2n,,Capacitor_SMD:C_0603_1608Metric,U4 charge pump / X7R 50 V 10%,
+C10,1,100n,,Capacitor_SMD:C_0603_1608Metric,U5 VDD / X7R 10 V 10%,
+C11,1,100n,,Capacitor_SMD:C_0603_1608Metric,U5 VDDIO / X7R 10 V 10%,
+C12,1,100n,,Capacitor_SMD:C_0603_1608Metric,U6 bypass / X7R 10 V 10%,
+C13,1,100n,,Capacitor_SMD:C_0603_1608Metric,D1 bypass / X7R 10 V 10%,
+C14,1,100n,,Capacitor_SMD:C_0603_1608Metric,D2 bypass / X7R 10 V 10%,
+C15,1,100n,,Capacitor_SMD:C_0603_1608Metric,J2 bypass / X7R 10 V 10%,
+TP1,0,GND,,TestPoint:TestPoint_Pad_D1.5mm,Probe pad,
+TP2,0,+3V3,,TestPoint:TestPoint_Pad_D1.5mm,Probe pad,
+TP3,0,+5V,,TestPoint:TestPoint_Pad_D1.5mm,Probe pad,
+TP4,0,RXD0,,TestPoint:TestPoint_Pad_D1.5mm,Probe pad,
+TP5,0,TXD0,,TestPoint:TestPoint_Pad_D1.5mm,Probe pad,
+TP6,0,SDA,,TestPoint:TestPoint_Pad_D1.5mm,Probe pad,
+TP7,0,SCL,,TestPoint:TestPoint_Pad_D1.5mm,Probe pad,
+H1,0,M2,,MountingHole:MountingHole_2.2mm_M2,Non-plated mounting hole,
+H2,0,M2,,MountingHole:MountingHole_2.2mm_M2,Non-plated mounting hole,
+H3,0,M2,,MountingHole:MountingHole_2.2mm_M2,Non-plated mounting hole,
+H4,0,M2,,MountingHole:MountingHole_2.2mm_M2,Non-plated mounting hole,
+J3,1,CAM CTRL,M50-3531042,Connector_PinHeader_1.27mm:PinHeader_1x10_P1.27mm_Vertical,3.3 V DVP adapter with SCCB pull-ups,https://cdn.harwin.com/pdfs/Harwin_PC_PCB_Connectors.pdf#page=25
+J4,1,CAM DATA,M50-3531042,Connector_PinHeader_1.27mm:PinHeader_1x10_P1.27mm_Vertical,"3.3 V DVP adapter, D0 is least significant",https://cdn.harwin.com/pdfs/Harwin_PC_PCB_Connectors.pdf#page=25
+J5,1,AUDIO,M50-3530642,Connector_PinHeader_1.27mm:PinHeader_1x06_P1.27mm_Vertical,"3.3 V I2S mic, amp needs separate power and common return",https://cdn.harwin.com/pdfs/Harwin_PC_PCB_Connectors.pdf#page=25
+J6,1,SERVO CTRL,,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,Signal only to external inhibited servo buffer. No direct servo connection.,
+J7,1,AUX I2C,,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,"3.3 V sensor chain, verify module pull-ups",
+J8,1,CHEEKS,,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,Remote pixels replace D1 and D2. Observe 5 V source restrictions.,
+R15,1,100k,,Resistor_SMD:R_0603_1608Metric,"Weak bias, external hardware inhibit mandatory",
+R16,1,100k,,Resistor_SMD:R_0603_1608Metric,"Weak bias, external hardware inhibit mandatory",

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101215">
+<title>NOVA • Awakening Studio</title>
+<link rel="stylesheet" href="../simulator/explore.css">
+<link rel="stylesheet" href="studio.css">
+<header><a id="brand" href="#play" aria-label="NOVA playground"></a><span class="version">V2</span><span class="subtitle">Awakening Studio</span>
+<div class="spacer"></div><button id="source"><i></i>Simulation</button>
+<select id="speed" aria-label="Time scale"><option value="0">Pause</option><option selected value="1">1×</option><option value="5">5×</option><option value="30">30×</option><option value="300">300×</option></select>
+<button id="sound" title="Toggle sound" aria-label="Toggle sound"></button><button id="stop" title="Emergency stop for simulated motion">Stop</button></header>
+<main><nav aria-label="Workspaces"></nav>
+<div id="center"><section id="stage">
+<div id="halo"></div><div class="floor"></div><div id="shadow"></div>
+<canvas id="scene" aria-label="Interactive NOVA. Drag head to pet, desk to orbit or base to lift."></canvas>
+<div id="fallback" hidden><canvas width="128" height="64"></canvas>OLED preview · WebGL 2 unavailable</div>
+<div class="top"><div><strong id="state">Idle</strong><span id="clock"></span></div><div class="row" id="view"></div></div>
+<div id="caption"></div><div id="actions" class="row"></div>
+</section>
+<section id="trace"><div class="between"><h3 id="traceTitle">Live activity</h3><button id="history">Event log →</button></div><div id="readings"></div></section>
+</div>
+<aside><div class="between"><h2 id="title"></h2><span id="index"></span></div><div id="panel"></div></aside>
+<section id="pcb" hidden></section><section id="schematic" hidden></section><section id="bom" hidden></section>
+</main>
+<script src="../hardware/v2/board.js"></script><script src="../hardware/v2/cost.js"></script>
+<script src="../firmware/studio.js"></script><script src="../ml/model.js"></script><script src="../ml/infer.js"></script>
+<script src="brain.js"></script><script src="motion.js"></script><script src="expression.js"></script><script src="twin.js"></script>
+<script src="heritage.js"></script><script src="instruments.js"></script><script src="studio.js"></script>
+</html>

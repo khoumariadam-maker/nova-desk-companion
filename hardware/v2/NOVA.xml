@@ -1,0 +1,2578 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>D:\car-rover\NOVATEST\NOVA\hardware\v2\NOVA.kicad_sch</source>
+    <date>2026-12-20T13:49:10</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>NOVA   /   Awakening interface carrier</title>
+        <company>NOVA Engineering</company>
+        <rev>B DRAFT</rev>
+        <date>2026-12-20</date>
+        <source>NOVA.kicad_sch</source>
+        <comment number="1" value="Unqualified candidate - no fabrication release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="BZ1">
+      <value>Piezo</value>
+      <footprint>Buzzer_Beeper:Buzzer_Murata_PKMCS0909E</footprint>
+      <datasheet>https://www.murata.com/en-global/support/faqs/sound/sounder/char/sch0003</datasheet>
+      <description>Passive piezo transducer</description>
+      <fields>
+        <field name="MPN">PKMCS0909E4000-R1</field>
+        <field name="Footprint">Buzzer_Beeper:Buzzer_Murata_PKMCS0909E</field>
+        <field name="Datasheet">https://www.murata.com/en-global/support/faqs/sound/sounder/char/sch0003</field>
+        <field name="Description">Passive piezo transducer</field>
+      </fields>
+      <libsource lib="NOVA" part="BZ" description=""/>
+      <property name="MPN" value="PKMCS0909E4000-R1"/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>40cb4c7d-4319-5a2e-b675-e1179aac4b40</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C1">
+      <value>2.2u</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>U2 input / X7R 10 V 10%</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">U2 input / X7R 10 V 10%</field>
+      </fields>
+      <libsource lib="NOVA" part="C" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c6a5f721-a97a-570a-8e92-47441b980614</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>10u</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>U2 output / X7R 10 V 10%</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">U2 output / X7R 10 V 10%</field>
+      </fields>
+      <libsource lib="NOVA" part="C" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d88b825e-ae74-52b6-9ba1-34601628bd7c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>10u</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>U1 bulk / X7R 10 V 10%</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">U1 bulk / X7R 10 V 10%</field>
+      </fields>
+      <libsource lib="NOVA" part="C" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4d3d4cd3-e536-5c5f-b55c-5fc0f62cd237</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>U1 bypass / X7R 10 V 10%</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">U1 bypass / X7R 10 V 10%</field>
+      </fields>
+      <libsource lib="NOVA" part="C" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d5ba8e79-e8e1-58ef-8b73-15172eb2bd35</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Enable delay / X7R 10 V 10%</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Enable delay / X7R 10 V 10%</field>
+      </fields>
+      <libsource lib="NOVA" part="C" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>21685064-e490-5f9f-9ee9-7d8b8ef5a11e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>U4 VDD / X7R 10 V 10%</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">U4 VDD / X7R 10 V 10%</field>
+      </fields>
+      <libsource lib="NOVA" part="C" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7bd93dbd-efa3-50ec-b156-06b84f4c0aa7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>10n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>U4 VLOGIC / X7R 10 V 10%</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">U4 VLOGIC / X7R 10 V 10%</field>
+      </fields>
+      <libsource lib="NOVA" part="C" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1285195b-a40d-5026-819d-771dc3c08306</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>U4 regulator / X7R 10 V 10%</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">U4 regulator / X7R 10 V 10%</field>
+      </fields>
+      <libsource lib="NOVA" part="C" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>301dca27-d5b0-5673-b1c9-25cacac34443</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>2.2n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>U4 charge pump / X7R 50 V 10%</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">U4 charge pump / X7R 50 V 10%</field>
+      </fields>
+      <libsource lib="NOVA" part="C" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e0b45f12-42c4-5623-88c9-a7df4cec8b42</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>U5 VDD / X7R 10 V 10%</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">U5 VDD / X7R 10 V 10%</field>
+      </fields>
+      <libsource lib="NOVA" part="C" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>aa38eb57-7f2f-5261-8f76-d7794d6dd3e4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>U5 VDDIO / X7R 10 V 10%</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">U5 VDDIO / X7R 10 V 10%</field>
+      </fields>
+      <libsource lib="NOVA" part="C" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d67c8d04-bf45-5d1f-84db-8f4a43f6b400</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>U6 bypass / X7R 10 V 10%</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">U6 bypass / X7R 10 V 10%</field>
+      </fields>
+      <libsource lib="NOVA" part="C" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6bf33b62-eca9-582a-ae63-ed5dac449474</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>D1 bypass / X7R 10 V 10%</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">D1 bypass / X7R 10 V 10%</field>
+      </fields>
+      <libsource lib="NOVA" part="C" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>65b4fbf9-3a84-5860-ad08-c7085eeb7a1f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>D2 bypass / X7R 10 V 10%</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">D2 bypass / X7R 10 V 10%</field>
+      </fields>
+      <libsource lib="NOVA" part="C" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0e8e6873-cab1-545b-bc9c-0ebe1657aca2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>J2 bypass / X7R 10 V 10%</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">J2 bypass / X7R 10 V 10%</field>
+      </fields>
+      <libsource lib="NOVA" part="C" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b8624118-fba0-5d4a-b30f-2e89efacb342</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>WS2812B</value>
+      <footprint>LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm</footprint>
+      <datasheet>https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf</datasheet>
+      <description>Addressable cheek 1</description>
+      <fields>
+        <field name="MPN">WS2812B</field>
+        <field name="Footprint">LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm</field>
+        <field name="Datasheet">https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf</field>
+        <field name="Description">Addressable cheek 1</field>
+      </fields>
+      <libsource lib="NOVA" part="D1_WS2812B" description=""/>
+      <property name="MPN" value="WS2812B"/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>50bd93bd-9e96-5b15-9966-79e1f23dcb9f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>WS2812B</value>
+      <footprint>LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm</footprint>
+      <datasheet>https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf</datasheet>
+      <description>Addressable cheek 2</description>
+      <fields>
+        <field name="MPN">WS2812B</field>
+        <field name="Footprint">LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm</field>
+        <field name="Datasheet">https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf</field>
+        <field name="Description">Addressable cheek 2</field>
+      </fields>
+      <libsource lib="NOVA" part="D2_WS2812B" description=""/>
+      <property name="MPN" value="WS2812B"/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1648abea-7add-587e-9254-093bcee795a8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>PWR / green</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <datasheet>https://www.kingbrightusa.com/product.asp?catalog_name=LED&amp;product_id=AP1608SGC</datasheet>
+      <description>3.3 V indication</description>
+      <fields>
+        <field name="MPN">AP1608SGC</field>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet">https://www.kingbrightusa.com/product.asp?catalog_name=LED&amp;product_id=AP1608SGC</field>
+        <field name="Description">3.3 V indication</field>
+      </fields>
+      <libsource lib="NOVA" part="D" description=""/>
+      <property name="MPN" value="AP1608SGC"/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>164340be-21a1-559d-a6fe-a583556577b2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="E1">
+      <value>Touch</value>
+      <footprint>NOVA:Touch</footprint>
+      <description>Insulated copper electrode</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">NOVA:Touch</field>
+        <field name="Datasheet"/>
+        <field name="Description">Insulated copper electrode</field>
+      </fields>
+      <libsource lib="NOVA" part="E" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>918cffbe-ec3a-59f6-9b63-534b82c47011</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>0.75A PTC</value>
+      <footprint>Fuse:Fuse_1206_3216Metric</footprint>
+      <datasheet>https://www.littelfuse.com/assetdocs/resettable-ptcs-1206l-datasheet?assetguid=2b6a1515-d4ee-4c83-8bd4-152b4901b8f5</datasheet>
+      <description>Resettable overcurrent protection</description>
+      <fields>
+        <field name="MPN">1206L075/16WR</field>
+        <field name="Footprint">Fuse:Fuse_1206_3216Metric</field>
+        <field name="Datasheet">https://www.littelfuse.com/assetdocs/resettable-ptcs-1206l-datasheet?assetguid=2b6a1515-d4ee-4c83-8bd4-152b4901b8f5</field>
+        <field name="Description">Resettable overcurrent protection</field>
+      </fields>
+      <libsource lib="NOVA" part="F" description=""/>
+      <property name="MPN" value="1206L075/16WR"/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>47011165-a748-52a6-b71d-549aa1eb5114</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H1">
+      <value>M2</value>
+      <footprint>MountingHole:MountingHole_2.2mm_M2</footprint>
+      <description>Non-plated mounting hole</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">MountingHole:MountingHole_2.2mm_M2</field>
+        <field name="Datasheet"/>
+        <field name="Description">Non-plated mounting hole</field>
+      </fields>
+      <libsource lib="NOVA" part="H" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7092cdb7-1621-5e8c-b924-f6ac853d34af</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H2">
+      <value>M2</value>
+      <footprint>MountingHole:MountingHole_2.2mm_M2</footprint>
+      <description>Non-plated mounting hole</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">MountingHole:MountingHole_2.2mm_M2</field>
+        <field name="Datasheet"/>
+        <field name="Description">Non-plated mounting hole</field>
+      </fields>
+      <libsource lib="NOVA" part="H" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3e28f1ed-4436-51e5-a8eb-38f96810b327</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H3">
+      <value>M2</value>
+      <footprint>MountingHole:MountingHole_2.2mm_M2</footprint>
+      <description>Non-plated mounting hole</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">MountingHole:MountingHole_2.2mm_M2</field>
+        <field name="Datasheet"/>
+        <field name="Description">Non-plated mounting hole</field>
+      </fields>
+      <libsource lib="NOVA" part="H" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3fe9f801-c725-598d-a02a-332b0925ca70</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H4">
+      <value>M2</value>
+      <footprint>MountingHole:MountingHole_2.2mm_M2</footprint>
+      <description>Non-plated mounting hole</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">MountingHole:MountingHole_2.2mm_M2</field>
+        <field name="Datasheet"/>
+        <field name="Description">Non-plated mounting hole</field>
+      </fields>
+      <libsource lib="NOVA" part="H" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0776534b-406e-5261-9cc8-e6e75701dc02</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>USB-C 2.0</value>
+      <footprint>Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal</footprint>
+      <datasheet>https://gct.co/connector/usb4105</datasheet>
+      <description>USB-C sink and native USB</description>
+      <fields>
+        <field name="MPN">USB4105-GF-A</field>
+        <field name="Footprint">Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal</field>
+        <field name="Datasheet">https://gct.co/connector/usb4105</field>
+        <field name="Description">USB-C sink and native USB</field>
+      </fields>
+      <libsource lib="NOVA" part="J1_USB-C_2_0" description=""/>
+      <property name="MPN" value="USB4105-GF-A"/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>758b6e13-b6d3-59de-b1b2-1e697c56cbe3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A1"/>
+            <pin num="A4"/>
+            <pin num="A5"/>
+            <pin num="A6"/>
+            <pin num="A7"/>
+            <pin num="A8"/>
+            <pin num="A9"/>
+            <pin num="A12"/>
+            <pin num="B1"/>
+            <pin num="SH"/>
+            <pin num="B12"/>
+            <pin num="B9"/>
+            <pin num="B8"/>
+            <pin num="B7"/>
+            <pin num="B6"/>
+            <pin num="B5"/>
+            <pin num="B4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>OLED 128x64</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <datasheet>https://cdn-shop.adafruit.com/datasheets/SSD1306.pdf</datasheet>
+      <description>SSD1306 3.3 V I2C module, GND first, 0x3C</description>
+      <fields>
+        <field name="MPN">SSD1306 module TBD</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet">https://cdn-shop.adafruit.com/datasheets/SSD1306.pdf</field>
+        <field name="Description">SSD1306 3.3 V I2C module, GND first, 0x3C</field>
+      </fields>
+      <libsource lib="NOVA" part="J2_OLED_128x64" description=""/>
+      <property name="MPN" value="SSD1306 module TBD"/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8985d19d-d1ba-58e7-a698-03ba0657d748</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>CAM CTRL</value>
+      <footprint>Connector_PinHeader_1.27mm:PinHeader_1x10_P1.27mm_Vertical</footprint>
+      <datasheet>https://cdn.harwin.com/pdfs/Harwin_PC_PCB_Connectors.pdf#page=25</datasheet>
+      <description>3.3 V DVP adapter with SCCB pull-ups</description>
+      <fields>
+        <field name="MPN">M50-3531042</field>
+        <field name="Footprint">Connector_PinHeader_1.27mm:PinHeader_1x10_P1.27mm_Vertical</field>
+        <field name="Datasheet">https://cdn.harwin.com/pdfs/Harwin_PC_PCB_Connectors.pdf#page=25</field>
+        <field name="Description">3.3 V DVP adapter with SCCB pull-ups</field>
+      </fields>
+      <libsource lib="NOVA" part="J3_CAM_CTRL" description=""/>
+      <property name="MPN" value="M50-3531042"/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cd5cc98b-8dc6-5f91-96d5-422bda0dabee</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="10"/>
+            <pin num="9"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>CAM DATA</value>
+      <footprint>Connector_PinHeader_1.27mm:PinHeader_1x10_P1.27mm_Vertical</footprint>
+      <datasheet>https://cdn.harwin.com/pdfs/Harwin_PC_PCB_Connectors.pdf#page=25</datasheet>
+      <description>3.3 V DVP adapter, D0 is least significant</description>
+      <fields>
+        <field name="MPN">M50-3531042</field>
+        <field name="Footprint">Connector_PinHeader_1.27mm:PinHeader_1x10_P1.27mm_Vertical</field>
+        <field name="Datasheet">https://cdn.harwin.com/pdfs/Harwin_PC_PCB_Connectors.pdf#page=25</field>
+        <field name="Description">3.3 V DVP adapter, D0 is least significant</field>
+      </fields>
+      <libsource lib="NOVA" part="J4_CAM_DATA" description=""/>
+      <property name="MPN" value="M50-3531042"/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9cefe66a-a295-50bd-972a-2272d39eed23</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="10"/>
+            <pin num="9"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>AUDIO</value>
+      <footprint>Connector_PinHeader_1.27mm:PinHeader_1x06_P1.27mm_Vertical</footprint>
+      <datasheet>https://cdn.harwin.com/pdfs/Harwin_PC_PCB_Connectors.pdf#page=25</datasheet>
+      <description>3.3 V I2S mic, amp needs separate power and common return</description>
+      <fields>
+        <field name="MPN">M50-3530642</field>
+        <field name="Footprint">Connector_PinHeader_1.27mm:PinHeader_1x06_P1.27mm_Vertical</field>
+        <field name="Datasheet">https://cdn.harwin.com/pdfs/Harwin_PC_PCB_Connectors.pdf#page=25</field>
+        <field name="Description">3.3 V I2S mic, amp needs separate power and common return</field>
+      </fields>
+      <libsource lib="NOVA" part="J5_AUDIO" description=""/>
+      <property name="MPN" value="M50-3530642"/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>44a1cf1a-ceba-5147-95c9-fb8ae3dc00f2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>SERVO CTRL</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <description>Signal only to external inhibited servo buffer. No direct servo connection.</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Signal only to external inhibited servo buffer. No direct servo connection.</field>
+      </fields>
+      <libsource lib="NOVA" part="J6_SERVO_CTRL" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>75405337-34cb-5251-a2b3-68c72f8bef0e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J7">
+      <value>AUX I2C</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <description>3.3 V sensor chain, verify module pull-ups</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">3.3 V sensor chain, verify module pull-ups</field>
+      </fields>
+      <libsource lib="NOVA" part="J7_AUX_I2C" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>513ee5f4-32d2-558c-ba49-36d9ae00970d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J8">
+      <value>CHEEKS</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <description>Remote pixels replace D1 and D2. Observe 5 V source restrictions.</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Remote pixels replace D1 and D2. Observe 5 V source restrictions.</field>
+      </fields>
+      <libsource lib="NOVA" part="J8_CHEEKS" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>da144d53-2bb8-50ee-9d2b-95d805e23111</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>5.1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Type-C Rd / 1% 0.1 W</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Type-C Rd / 1% 0.1 W</field>
+      </fields>
+      <libsource lib="NOVA" part="R" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>99ddfd32-3b60-5b15-9b49-1b9b0e3da5d1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>5.1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Type-C Rd / 1% 0.1 W</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Type-C Rd / 1% 0.1 W</field>
+      </fields>
+      <libsource lib="NOVA" part="R" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ab71b844-082e-50ed-a342-5b207fee35e1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>22</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>USB series / 1% 0.1 W</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">USB series / 1% 0.1 W</field>
+      </fields>
+      <libsource lib="NOVA" part="R" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f1a1ead7-1609-5227-a449-44a06b1c855c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>22</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>USB series / 1% 0.1 W</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">USB series / 1% 0.1 W</field>
+      </fields>
+      <libsource lib="NOVA" part="R" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>db81d7f6-0ffa-55c5-8fd6-0e8e14524c68</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Enable pull-up / 1% 0.1 W</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Enable pull-up / 1% 0.1 W</field>
+      </fields>
+      <libsource lib="NOVA" part="R" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7d3fb5ef-9ee8-5e2e-a931-eb52bd661b21</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Boot pull-up / 1% 0.1 W</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Boot pull-up / 1% 0.1 W</field>
+      </fields>
+      <libsource lib="NOVA" part="R" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a243683b-702f-5b90-9977-3b92cbb4785e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>2.2k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Bus pull-up / 1% 0.1 W</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Bus pull-up / 1% 0.1 W</field>
+      </fields>
+      <libsource lib="NOVA" part="R" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d08e3d16-bacd-57fd-bcd4-0135f08fec18</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>2.2k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Bus pull-up / 1% 0.1 W</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Bus pull-up / 1% 0.1 W</field>
+      </fields>
+      <libsource lib="NOVA" part="R" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e3600208-5bbe-512f-8814-8dc07dd7a815</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>510</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Touch series / 1% 0.1 W</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Touch series / 1% 0.1 W</field>
+      </fields>
+      <libsource lib="NOVA" part="R" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>77b61a5b-cd75-5c40-aebc-cf98f5efba56</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>RGB reset bias / 1% 0.1 W</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">RGB reset bias / 1% 0.1 W</field>
+      </fields>
+      <libsource lib="NOVA" part="R" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>69136283-b2a8-5d69-a150-30e45effb173</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>100</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>RGB termination / 1% 0.1 W</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">RGB termination / 1% 0.1 W</field>
+      </fields>
+      <libsource lib="NOVA" part="R" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>20ef41d2-e651-5499-b73e-a825d4fec7d6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>330</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Piezo current limit / 1% 0.1 W</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Piezo current limit / 1% 0.1 W</field>
+      </fields>
+      <libsource lib="NOVA" part="R" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c56be2b7-1891-573f-a50a-4a36b38fb694</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Piezo bleed / 1% 0.1 W</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Piezo bleed / 1% 0.1 W</field>
+      </fields>
+      <libsource lib="NOVA" part="R" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>814e5982-0f96-54d5-ac81-e6e4eae009ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>LED current limit / 1% 0.1 W</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">LED current limit / 1% 0.1 W</field>
+      </fields>
+      <libsource lib="NOVA" part="R" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>60d52e6b-f4d0-5d35-a57a-9e5d8950727e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Weak bias, external hardware inhibit mandatory</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Weak bias, external hardware inhibit mandatory</field>
+      </fields>
+      <libsource lib="NOVA" part="R" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3fb48b54-b339-50fc-974c-ee51deafbd6d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Weak bias, external hardware inhibit mandatory</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Weak bias, external hardware inhibit mandatory</field>
+      </fields>
+      <libsource lib="NOVA" part="R" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>74c72827-f5e4-5cf4-b71d-cae77b5f9ed3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>RESET</value>
+      <footprint>Button_Switch_SMD:SW_SPST_B3U-1000P</footprint>
+      <datasheet>https://components.omron.com/us-en/products/switches/B3U</datasheet>
+      <description>Momentary normally open</description>
+      <fields>
+        <field name="MPN">B3U-1000P</field>
+        <field name="Footprint">Button_Switch_SMD:SW_SPST_B3U-1000P</field>
+        <field name="Datasheet">https://components.omron.com/us-en/products/switches/B3U</field>
+        <field name="Description">Momentary normally open</field>
+      </fields>
+      <libsource lib="NOVA" part="SW" description=""/>
+      <property name="MPN" value="B3U-1000P"/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4f6b7a6c-8850-5f7e-a464-9d9068e12278</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW2">
+      <value>BOOT</value>
+      <footprint>Button_Switch_SMD:SW_SPST_B3U-1000P</footprint>
+      <datasheet>https://components.omron.com/us-en/products/switches/B3U</datasheet>
+      <description>Momentary normally open</description>
+      <fields>
+        <field name="MPN">B3U-1000P</field>
+        <field name="Footprint">Button_Switch_SMD:SW_SPST_B3U-1000P</field>
+        <field name="Datasheet">https://components.omron.com/us-en/products/switches/B3U</field>
+        <field name="Description">Momentary normally open</field>
+      </fields>
+      <libsource lib="NOVA" part="SW" description=""/>
+      <property name="MPN" value="B3U-1000P"/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7db18b7e-7bf3-5520-9d17-0d0cc128ed0a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>GND</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>Probe pad</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Probe pad</field>
+      </fields>
+      <libsource lib="NOVA" part="TP" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c58904f1-3b8a-5394-a16b-38e6fccd739b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>+3V3</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>Probe pad</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Probe pad</field>
+      </fields>
+      <libsource lib="NOVA" part="TP" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3a165196-873f-573b-9174-21ac734ee6cc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>+5V</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>Probe pad</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Probe pad</field>
+      </fields>
+      <libsource lib="NOVA" part="TP" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>521abb1a-86ea-5b5f-af48-95b48e526180</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>RXD0</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>Probe pad</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Probe pad</field>
+      </fields>
+      <libsource lib="NOVA" part="TP" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>98c71c99-58f0-59aa-bc55-3058f927d1ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>TXD0</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>Probe pad</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Probe pad</field>
+      </fields>
+      <libsource lib="NOVA" part="TP" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>221c74a3-02f1-51df-9926-2c2048a3084c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP6">
+      <value>SDA</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>Probe pad</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Probe pad</field>
+      </fields>
+      <libsource lib="NOVA" part="TP" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>71f797d8-59b6-527e-9648-6a9bbd8c4b1d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP7">
+      <value>SCL</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>Probe pad</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Probe pad</field>
+      </fields>
+      <libsource lib="NOVA" part="TP" description=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>98dd9178-a991-521d-bbcd-d374c14ee9e8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>ESP32-S3-WROOM-1</value>
+      <footprint>RF_Module:ESP32-S3-WROOM-1</footprint>
+      <datasheet>https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf</datasheet>
+      <description>16 MB flash, 8 MB octal PSRAM, PCB antenna</description>
+      <fields>
+        <field name="MPN">ESP32-S3-WROOM-1-N16R8</field>
+        <field name="Footprint">RF_Module:ESP32-S3-WROOM-1</field>
+        <field name="Datasheet">https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf</field>
+        <field name="Description">16 MB flash, 8 MB octal PSRAM, PCB antenna</field>
+      </fields>
+      <libsource lib="NOVA" part="U1_ESP32-S3-WROOM-1" description=""/>
+      <property name="MPN" value="ESP32-S3-WROOM-1-N16R8"/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fe617db9-bf9d-5ce3-8ed5-41741b5307b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="41"/>
+            <pin num="40"/>
+            <pin num="39"/>
+            <pin num="38"/>
+            <pin num="37"/>
+            <pin num="36"/>
+            <pin num="35"/>
+            <pin num="34"/>
+            <pin num="33"/>
+            <pin num="32"/>
+            <pin num="31"/>
+            <pin num="30"/>
+            <pin num="29"/>
+            <pin num="28"/>
+            <pin num="27"/>
+            <pin num="26"/>
+            <pin num="25"/>
+            <pin num="24"/>
+            <pin num="23"/>
+            <pin num="22"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>LDL1117-3.3</value>
+      <footprint>Package_TO_SOT_SMD:SOT-223-3_TabPin2</footprint>
+      <datasheet>https://www.st.com/resource/en/datasheet/ldl1117.pdf</datasheet>
+      <description>3.3 V linear regulator</description>
+      <fields>
+        <field name="MPN">LDL1117S33R</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-223-3_TabPin2</field>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/ldl1117.pdf</field>
+        <field name="Description">3.3 V linear regulator</field>
+      </fields>
+      <libsource lib="NOVA" part="U2_LDL1117-3_3" description=""/>
+      <property name="MPN" value="LDL1117S33R"/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9b5bdf9f-2b2d-5f12-938f-fa80ab5aa4d6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>USBLC6-2</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <datasheet>https://www.st.com/resource/en/datasheet/usblc6-2.pdf</datasheet>
+      <description>USB transient suppression</description>
+      <fields>
+        <field name="MPN">USBLC6-2SC6</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/usblc6-2.pdf</field>
+        <field name="Description">USB transient suppression</field>
+      </fields>
+      <libsource lib="NOVA" part="U3_USBLC6-2" description=""/>
+      <property name="MPN" value="USBLC6-2SC6"/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f992963d-a7df-54c4-9c4c-4c6ad0dfc397</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>MPU-6050</value>
+      <footprint>Sensor_Motion:InvenSense_QFN-24_4x4mm_P0.5mm</footprint>
+      <datasheet>https://download.mikroe.com/documents/datasheets/MPU_6050.pdf</datasheet>
+      <description>6-axis inertial sensor</description>
+      <fields>
+        <field name="MPN">MPU-6050</field>
+        <field name="Footprint">Sensor_Motion:InvenSense_QFN-24_4x4mm_P0.5mm</field>
+        <field name="Datasheet">https://download.mikroe.com/documents/datasheets/MPU_6050.pdf</field>
+        <field name="Description">6-axis inertial sensor</field>
+      </fields>
+      <libsource lib="NOVA" part="U4_MPU-6050" description=""/>
+      <property name="MPN" value="MPU-6050"/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>08ca66f4-d646-5ca1-bfdc-b6e70e134a09</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="24"/>
+            <pin num="23"/>
+            <pin num="22"/>
+            <pin num="21"/>
+            <pin num="20"/>
+            <pin num="19"/>
+            <pin num="18"/>
+            <pin num="17"/>
+            <pin num="16"/>
+            <pin num="15"/>
+            <pin num="14"/>
+            <pin num="13"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>BME280</value>
+      <footprint>Package_LGA:Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering</footprint>
+      <datasheet>https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf</datasheet>
+      <description>Temperature, humidity and pressure</description>
+      <fields>
+        <field name="MPN">BME280</field>
+        <field name="Footprint">Package_LGA:Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering</field>
+        <field name="Datasheet">https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf</field>
+        <field name="Description">Temperature, humidity and pressure</field>
+      </fields>
+      <libsource lib="NOVA" part="U5_BME280" description=""/>
+      <property name="MPN" value="BME280"/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7e4cdac3-712e-5110-98b1-3c0b80369d02</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>74AHCT1G125</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/sn74ahct1g125.pdf</datasheet>
+      <description>5 V logic buffer</description>
+      <fields>
+        <field name="MPN">SN74AHCT1G125DBVR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/sn74ahct1g125.pdf</field>
+        <field name="Description">5 V logic buffer</field>
+      </fields>
+      <libsource lib="NOVA" part="U6_74AHCT1G125" description=""/>
+      <property name="MPN" value="SN74AHCT1G125DBVR"/>
+      <property name="Sheetname" value="NOVA"/>
+      <property name="Sheetfile" value="NOVA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>25648b1f-1566-5406-ac3b-243b324fc923</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="NOVA" part="BZ">
+      <fields>
+        <field name="Reference">BZ</field>
+        <field name="Value">BZ</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="D">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="D1_WS2812B">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D1_WS2812B</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="power_in"/>
+        <pin num="2" name="DOUT" type="output"/>
+        <pin num="3" name="VSS" type="power_in"/>
+        <pin num="4" name="DIN" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="D2_WS2812B">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D2_WS2812B</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="power_in"/>
+        <pin num="2" name="DOUT" type="output"/>
+        <pin num="3" name="VSS" type="power_in"/>
+        <pin num="4" name="DIN" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="E">
+      <fields>
+        <field name="Reference">E</field>
+        <field name="Value">E</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="F">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">F</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="H">
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">H</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="NOVA" part="J1_USB-C_2_0">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J1_USB-C_2_0</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="power_out"/>
+        <pin num="A4" name="VBUS" type="power_out"/>
+        <pin num="A5" name="CC1" type="passive"/>
+        <pin num="A6" name="D+" type="passive"/>
+        <pin num="A7" name="D-" type="passive"/>
+        <pin num="A8" name="SBU1" type="passive"/>
+        <pin num="A9" name="VBUS" type="passive"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B4" name="VBUS" type="passive"/>
+        <pin num="B5" name="CC2" type="passive"/>
+        <pin num="B6" name="D+" type="passive"/>
+        <pin num="B7" name="D-" type="passive"/>
+        <pin num="B8" name="SBU2" type="passive"/>
+        <pin num="B9" name="VBUS" type="passive"/>
+        <pin num="B12" name="GND" type="passive"/>
+        <pin num="SH" name="SHELL" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="J2_OLED_128x64">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J2_OLED_128x64</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="VCC" type="passive"/>
+        <pin num="3" name="SCL" type="passive"/>
+        <pin num="4" name="SDA" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="J3_CAM_CTRL">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J3_CAM_CTRL</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+        <pin num="4" name="" type="passive"/>
+        <pin num="5" name="" type="passive"/>
+        <pin num="6" name="" type="passive"/>
+        <pin num="7" name="" type="passive"/>
+        <pin num="8" name="" type="passive"/>
+        <pin num="9" name="" type="passive"/>
+        <pin num="10" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="J4_CAM_DATA">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J4_CAM_DATA</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+        <pin num="4" name="" type="passive"/>
+        <pin num="5" name="" type="passive"/>
+        <pin num="6" name="" type="passive"/>
+        <pin num="7" name="" type="passive"/>
+        <pin num="8" name="" type="passive"/>
+        <pin num="9" name="" type="passive"/>
+        <pin num="10" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="J5_AUDIO">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J5_AUDIO</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+        <pin num="4" name="" type="passive"/>
+        <pin num="5" name="" type="passive"/>
+        <pin num="6" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="J6_SERVO_CTRL">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J6_SERVO_CTRL</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="J7_AUX_I2C">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J7_AUX_I2C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+        <pin num="4" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="J8_CHEEKS">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J8_CHEEKS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="SW">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="TP">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="U1_ESP32-S3-WROOM-1">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">U1_ESP32-S3-WROOM-1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="3V3" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="IO4" type="bidirectional"/>
+        <pin num="5" name="IO5" type="bidirectional"/>
+        <pin num="6" name="IO6" type="bidirectional"/>
+        <pin num="7" name="IO7" type="bidirectional"/>
+        <pin num="8" name="IO15" type="bidirectional"/>
+        <pin num="9" name="IO16" type="bidirectional"/>
+        <pin num="10" name="IO17" type="bidirectional"/>
+        <pin num="11" name="IO18" type="bidirectional"/>
+        <pin num="12" name="IO8" type="bidirectional"/>
+        <pin num="13" name="IO19/D-" type="bidirectional"/>
+        <pin num="14" name="IO20/D+" type="bidirectional"/>
+        <pin num="15" name="IO3" type="bidirectional"/>
+        <pin num="16" name="IO46" type="input"/>
+        <pin num="17" name="IO9" type="bidirectional"/>
+        <pin num="18" name="IO10" type="bidirectional"/>
+        <pin num="19" name="IO11" type="bidirectional"/>
+        <pin num="20" name="IO12" type="bidirectional"/>
+        <pin num="21" name="IO13" type="bidirectional"/>
+        <pin num="22" name="IO14" type="bidirectional"/>
+        <pin num="23" name="IO21" type="bidirectional"/>
+        <pin num="24" name="IO47" type="bidirectional"/>
+        <pin num="25" name="IO48" type="bidirectional"/>
+        <pin num="26" name="IO45" type="bidirectional"/>
+        <pin num="27" name="IO0" type="bidirectional"/>
+        <pin num="28" name="IO35" type="bidirectional"/>
+        <pin num="29" name="IO36" type="bidirectional"/>
+        <pin num="30" name="IO37" type="bidirectional"/>
+        <pin num="31" name="IO38" type="bidirectional"/>
+        <pin num="32" name="IO39" type="bidirectional"/>
+        <pin num="33" name="IO40" type="bidirectional"/>
+        <pin num="34" name="IO41" type="bidirectional"/>
+        <pin num="35" name="IO42" type="bidirectional"/>
+        <pin num="36" name="RXD0" type="input"/>
+        <pin num="37" name="TXD0" type="output"/>
+        <pin num="38" name="IO2" type="bidirectional"/>
+        <pin num="39" name="IO1" type="bidirectional"/>
+        <pin num="40" name="GND" type="power_in"/>
+        <pin num="41" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="U2_LDL1117-3_3">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">U2_LDL1117-3_3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="OUT" type="power_out"/>
+        <pin num="3" name="IN" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="U3_USBLC6-2">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">U3_USBLC6-2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IO1" type="passive"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="IO2" type="passive"/>
+        <pin num="4" name="IO2" type="passive"/>
+        <pin num="5" name="VBUS" type="power_in"/>
+        <pin num="6" name="IO1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="U4_MPU-6050">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">U4_MPU-6050</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CLKIN" type="input"/>
+        <pin num="2" name="NC" type="no_connect"/>
+        <pin num="3" name="NC" type="no_connect"/>
+        <pin num="4" name="NC" type="no_connect"/>
+        <pin num="5" name="NC" type="no_connect"/>
+        <pin num="6" name="AUX_DA" type="bidirectional"/>
+        <pin num="7" name="AUX_CL" type="input"/>
+        <pin num="8" name="VLOGIC" type="power_in"/>
+        <pin num="9" name="AD0" type="input"/>
+        <pin num="10" name="REGOUT" type="output"/>
+        <pin num="11" name="FSYNC" type="input"/>
+        <pin num="12" name="INT" type="output"/>
+        <pin num="13" name="VDD" type="power_in"/>
+        <pin num="14" name="NC" type="no_connect"/>
+        <pin num="15" name="NC" type="no_connect"/>
+        <pin num="16" name="NC" type="no_connect"/>
+        <pin num="17" name="NC" type="no_connect"/>
+        <pin num="18" name="GND" type="power_in"/>
+        <pin num="19" name="RESV" type="no_connect"/>
+        <pin num="20" name="CPOUT" type="output"/>
+        <pin num="21" name="RESV" type="no_connect"/>
+        <pin num="22" name="RESV" type="no_connect"/>
+        <pin num="23" name="SCL" type="input"/>
+        <pin num="24" name="SDA" type="bidirectional"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="U5_BME280">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">U5_BME280</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="CSB" type="input"/>
+        <pin num="3" name="SDI" type="bidirectional"/>
+        <pin num="4" name="SCK" type="input"/>
+        <pin num="5" name="SDO" type="input"/>
+        <pin num="6" name="VDDIO" type="power_in"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="NOVA" part="U6_74AHCT1G125">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">U6_74AHCT1G125</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="~{OE}" type="input"/>
+        <pin num="2" name="A" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="Y" type="tri_state"/>
+        <pin num="5" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="NOVA">
+      <uri>${KIPRJMOD}/NOVA.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+3V3" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="VCC_2" pintype="passive"/>
+      <node ref="J3" pin="10" pintype="passive"/>
+      <node ref="J5" pin="6" pintype="passive"/>
+      <node ref="J7" pin="2" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="TP2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="3V3_2" pintype="power_in"/>
+      <node ref="U2" pin="2" pinfunction="OUT_2" pintype="power_out"/>
+      <node ref="U4" pin="13" pinfunction="VDD_13" pintype="power_in"/>
+      <node ref="U4" pin="8" pinfunction="VLOGIC_8" pintype="power_in"/>
+      <node ref="U5" pin="2" pinfunction="CSB_2" pintype="input"/>
+      <node ref="U5" pin="6" pinfunction="VDDIO_6" pintype="power_in"/>
+      <node ref="U5" pin="8" pinfunction="VDD_8" pintype="power_in"/>
+    </net>
+    <net code="2" name="+5V" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="VDD_1" pintype="power_in"/>
+      <node ref="D2" pin="1" pinfunction="VDD_1" pintype="power_in"/>
+      <node ref="F1" pin="2" pintype="passive"/>
+      <node ref="J8" pin="2" pintype="passive"/>
+      <node ref="TP3" pin="1" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="IN_3" pintype="power_in"/>
+      <node ref="U6" pin="5" pinfunction="VCC_5" pintype="power_in"/>
+    </net>
+    <net code="3" name="AMP_DATA" class="Default">
+      <node ref="J5" pin="5" pintype="passive"/>
+      <node ref="U1" pin="23" pinfunction="IO21_23" pintype="bidirectional"/>
+    </net>
+    <net code="4" name="BCLK" class="Default">
+      <node ref="J5" pin="2" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="IO7_7" pintype="bidirectional"/>
+    </net>
+    <net code="5" name="BOOT" class="Default">
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="SW2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="27" pinfunction="IO0_27" pintype="bidirectional"/>
+    </net>
+    <net code="6" name="BUZZ" class="Default">
+      <node ref="BZ1" pin="1" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+    </net>
+    <net code="7" name="CC1" class="Default">
+      <node ref="J1" pin="A5" pinfunction="CC1_A5" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="8" name="CC2" class="Default">
+      <node ref="J1" pin="B5" pinfunction="CC2_B5" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="9" name="CPOUT" class="Default">
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="U4" pin="20" pinfunction="CPOUT_20" pintype="output"/>
+    </net>
+    <net code="10" name="D0" class="Default">
+      <node ref="J4" pin="8" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="IO10_18" pintype="bidirectional"/>
+    </net>
+    <net code="11" name="D1" class="Default">
+      <node ref="J4" pin="7" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="IO11_19" pintype="bidirectional"/>
+    </net>
+    <net code="12" name="D2" class="Default">
+      <node ref="J4" pin="6" pintype="passive"/>
+      <node ref="U1" pin="20" pinfunction="IO12_20" pintype="bidirectional"/>
+    </net>
+    <net code="13" name="D3" class="Default">
+      <node ref="J4" pin="5" pintype="passive"/>
+      <node ref="U1" pin="21" pinfunction="IO13_21" pintype="bidirectional"/>
+    </net>
+    <net code="14" name="D4" class="Default">
+      <node ref="J4" pin="4" pintype="passive"/>
+      <node ref="U1" pin="22" pinfunction="IO14_22" pintype="bidirectional"/>
+    </net>
+    <net code="15" name="D5" class="Default">
+      <node ref="J4" pin="2" pintype="passive"/>
+      <node ref="U1" pin="24" pinfunction="IO47_24" pintype="bidirectional"/>
+    </net>
+    <net code="16" name="D6" class="Default">
+      <node ref="J4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="25" pinfunction="IO48_25" pintype="bidirectional"/>
+    </net>
+    <net code="17" name="D7" class="Default">
+      <node ref="J3" pin="9" pintype="passive"/>
+      <node ref="U1" pin="31" pinfunction="IO38_31" pintype="bidirectional"/>
+    </net>
+    <net code="18" name="EN" class="Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="EN_3" pintype="input"/>
+    </net>
+    <net code="19" name="ESP_D+" class="Default">
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="IO20/D+_14" pintype="bidirectional"/>
+    </net>
+    <net code="20" name="ESP_D-" class="Default">
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="IO19/D-_13" pintype="bidirectional"/>
+    </net>
+    <net code="21" name="GND" class="Default">
+      <node ref="BZ1" pin="2" pintype="passive"/>
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D1" pin="3" pinfunction="VSS_3" pintype="power_in"/>
+      <node ref="D2" pin="3" pinfunction="VSS_3" pintype="power_in"/>
+      <node ref="D3" pin="1" pintype="passive"/>
+      <node ref="J1" pin="A1" pinfunction="GND_A1" pintype="power_out"/>
+      <node ref="J1" pin="A12" pinfunction="GND_A12" pintype="passive"/>
+      <node ref="J1" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="J1" pin="B12" pinfunction="GND_B12" pintype="passive"/>
+      <node ref="J1" pin="SH" pinfunction="SHELL_SH" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J3" pin="3" pintype="passive"/>
+      <node ref="J3" pin="8" pintype="passive"/>
+      <node ref="J4" pin="10" pintype="passive"/>
+      <node ref="J4" pin="3" pintype="passive"/>
+      <node ref="J4" pin="9" pintype="passive"/>
+      <node ref="J5" pin="1" pintype="passive"/>
+      <node ref="J6" pin="1" pintype="passive"/>
+      <node ref="J7" pin="1" pintype="passive"/>
+      <node ref="J8" pin="1" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="2" pintype="passive"/>
+      <node ref="SW2" pin="2" pintype="passive"/>
+      <node ref="TP1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="U1" pin="40" pinfunction="GND_40" pintype="power_in"/>
+      <node ref="U1" pin="41" pinfunction="EP_41" pintype="power_in"/>
+      <node ref="U2" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="U3" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U4" pin="1" pinfunction="CLKIN_1" pintype="input"/>
+      <node ref="U4" pin="11" pinfunction="FSYNC_11" pintype="input"/>
+      <node ref="U4" pin="18" pinfunction="GND_18" pintype="power_in"/>
+      <node ref="U4" pin="9" pinfunction="AD0_9" pintype="input"/>
+      <node ref="U5" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="U5" pin="5" pinfunction="SDO_5" pintype="input"/>
+      <node ref="U5" pin="7" pinfunction="GND_7" pintype="power_in"/>
+      <node ref="U6" pin="1" pinfunction="~{OE}_1" pintype="input"/>
+      <node ref="U6" pin="3" pinfunction="GND_3" pintype="power_in"/>
+    </net>
+    <net code="22" name="HREF" class="Default">
+      <node ref="J3" pin="6" pintype="passive"/>
+      <node ref="U1" pin="33" pinfunction="IO40_33" pintype="bidirectional"/>
+    </net>
+    <net code="23" name="MIC_DATA" class="Default">
+      <node ref="J5" pin="4" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="IO18_11" pintype="bidirectional"/>
+    </net>
+    <net code="24" name="PAD" class="Default">
+      <node ref="E1" pin="1" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+    </net>
+    <net code="25" name="PAN" class="Default">
+      <node ref="J6" pin="2" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="IO5_5" pintype="bidirectional"/>
+    </net>
+    <net code="26" name="PCLK" class="Default">
+      <node ref="J3" pin="7" pintype="passive"/>
+      <node ref="U1" pin="32" pinfunction="IO39_32" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="PIEZO" class="Default">
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="IO17_10" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="PWR_LED" class="Default">
+      <node ref="D3" pin="2" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+    </net>
+    <net code="29" name="REGOUT" class="Default">
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="U4" pin="10" pinfunction="REGOUT_10" pintype="output"/>
+    </net>
+    <net code="30" name="RGB" class="Default">
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="IO16_9" pintype="bidirectional"/>
+      <node ref="U6" pin="2" pinfunction="A_2" pintype="input"/>
+    </net>
+    <net code="31" name="RGB_5V" class="Default">
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="U6" pin="4" pinfunction="Y_4" pintype="tri_state"/>
+    </net>
+    <net code="32" name="RGB_IN" class="Default">
+      <node ref="D1" pin="4" pinfunction="DIN_4" pintype="input"/>
+      <node ref="J8" pin="3" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+    </net>
+    <net code="33" name="RGB_LINK" class="Default">
+      <node ref="D1" pin="2" pinfunction="DOUT_2" pintype="output"/>
+      <node ref="D2" pin="4" pinfunction="DIN_4" pintype="input"/>
+    </net>
+    <net code="34" name="RXD0" class="Default">
+      <node ref="TP4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="36" pinfunction="RXD0_36" pintype="input"/>
+    </net>
+    <net code="35" name="SCL" class="Default">
+      <node ref="J2" pin="3" pinfunction="SCL_3" pintype="passive"/>
+      <node ref="J7" pin="3" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="TP7" pin="1" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="IO9_17" pintype="bidirectional"/>
+      <node ref="U4" pin="23" pinfunction="SCL_23" pintype="input"/>
+      <node ref="U5" pin="4" pinfunction="SCK_4" pintype="input"/>
+    </net>
+    <net code="36" name="SDA" class="Default">
+      <node ref="J2" pin="4" pinfunction="SDA_4" pintype="passive"/>
+      <node ref="J7" pin="4" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="TP6" pin="1" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="IO8_12" pintype="bidirectional"/>
+      <node ref="U4" pin="24" pinfunction="SDA_24" pintype="bidirectional"/>
+      <node ref="U5" pin="3" pinfunction="SDI_3" pintype="bidirectional"/>
+    </net>
+    <net code="37" name="SIOC" class="Default">
+      <node ref="J3" pin="2" pintype="passive"/>
+      <node ref="U1" pin="38" pinfunction="IO2_38" pintype="bidirectional"/>
+    </net>
+    <net code="38" name="SIOD" class="Default">
+      <node ref="J3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="39" pinfunction="IO1_39" pintype="bidirectional"/>
+    </net>
+    <net code="39" name="TILT" class="Default">
+      <node ref="J6" pin="3" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="IO6_6" pintype="bidirectional"/>
+    </net>
+    <net code="40" name="TOUCH" class="Default">
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="IO4_4" pintype="bidirectional"/>
+    </net>
+    <net code="41" name="TXD0" class="Default">
+      <node ref="TP5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="37" pinfunction="TXD0_37" pintype="output"/>
+    </net>
+    <net code="42" name="USB_D+" class="Default">
+      <node ref="J1" pin="A6" pinfunction="D+_A6" pintype="passive"/>
+      <node ref="J1" pin="B6" pinfunction="D+_B6" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="IO2_3" pintype="passive"/>
+      <node ref="U3" pin="4" pinfunction="IO2_4" pintype="passive"/>
+    </net>
+    <net code="43" name="USB_D-" class="Default">
+      <node ref="J1" pin="A7" pinfunction="D-_A7" pintype="passive"/>
+      <node ref="J1" pin="B7" pinfunction="D-_B7" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="IO1_1" pintype="passive"/>
+      <node ref="U3" pin="6" pinfunction="IO1_6" pintype="passive"/>
+    </net>
+    <net code="44" name="VBUS" class="Default">
+      <node ref="F1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="A4" pinfunction="VBUS_A4" pintype="power_out"/>
+      <node ref="J1" pin="A9" pinfunction="VBUS_A9" pintype="passive"/>
+      <node ref="J1" pin="B4" pinfunction="VBUS_B4" pintype="passive"/>
+      <node ref="J1" pin="B9" pinfunction="VBUS_B9" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="VBUS_5" pintype="power_in"/>
+    </net>
+    <net code="45" name="VSYNC" class="Default">
+      <node ref="J3" pin="5" pintype="passive"/>
+      <node ref="U1" pin="34" pinfunction="IO41_34" pintype="bidirectional"/>
+    </net>
+    <net code="46" name="WS" class="Default">
+      <node ref="J5" pin="3" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="IO15_8" pintype="bidirectional"/>
+    </net>
+    <net code="47" name="XCLK" class="Default">
+      <node ref="J3" pin="4" pintype="passive"/>
+      <node ref="U1" pin="35" pinfunction="IO42_35" pintype="bidirectional"/>
+    </net>
+    <net code="48" name="unconnected-(D2-DOUT-Pad2)" class="Default">
+      <node ref="D2" pin="2" pinfunction="DOUT_2" pintype="output+no_connect"/>
+    </net>
+    <net code="49" name="unconnected-(J1-SBU1-PadA8)" class="Default">
+      <node ref="J1" pin="A8" pinfunction="SBU1_A8" pintype="passive+no_connect"/>
+    </net>
+    <net code="50" name="unconnected-(J1-SBU2-PadB8)" class="Default">
+      <node ref="J1" pin="B8" pinfunction="SBU2_B8" pintype="passive+no_connect"/>
+    </net>
+    <net code="51" name="unconnected-(U1-IO3-Pad15)" class="Default">
+      <node ref="U1" pin="15" pinfunction="IO3_15" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="52" name="unconnected-(U1-IO35-Pad28)" class="Default">
+      <node ref="U1" pin="28" pinfunction="IO35_28" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="53" name="unconnected-(U1-IO36-Pad29)" class="Default">
+      <node ref="U1" pin="29" pinfunction="IO36_29" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="54" name="unconnected-(U1-IO37-Pad30)" class="Default">
+      <node ref="U1" pin="30" pinfunction="IO37_30" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="55" name="unconnected-(U1-IO45-Pad26)" class="Default">
+      <node ref="U1" pin="26" pinfunction="IO45_26" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="56" name="unconnected-(U1-IO46-Pad16)" class="Default">
+      <node ref="U1" pin="16" pinfunction="IO46_16" pintype="input+no_connect"/>
+    </net>
+    <net code="57" name="unconnected-(U4-AUX_CL-Pad7)" class="Default">
+      <node ref="U4" pin="7" pinfunction="AUX_CL_7" pintype="input+no_connect"/>
+    </net>
+    <net code="58" name="unconnected-(U4-AUX_DA-Pad6)" class="Default">
+      <node ref="U4" pin="6" pinfunction="AUX_DA_6" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="59" name="unconnected-(U4-INT-Pad12)" class="Default">
+      <node ref="U4" pin="12" pinfunction="INT_12" pintype="output+no_connect"/>
+    </net>
+    <net code="60" name="unconnected-(U4-NC-Pad2)" class="Default">
+      <node ref="U4" pin="2" pinfunction="NC_2" pintype="no_connect"/>
+    </net>
+    <net code="61" name="unconnected-(U4-NC-Pad3)" class="Default">
+      <node ref="U4" pin="3" pinfunction="NC_3" pintype="no_connect"/>
+    </net>
+    <net code="62" name="unconnected-(U4-NC-Pad4)" class="Default">
+      <node ref="U4" pin="4" pinfunction="NC_4" pintype="no_connect"/>
+    </net>
+    <net code="63" name="unconnected-(U4-NC-Pad5)" class="Default">
+      <node ref="U4" pin="5" pinfunction="NC_5" pintype="no_connect"/>
+    </net>
+    <net code="64" name="unconnected-(U4-NC-Pad14)" class="Default">
+      <node ref="U4" pin="14" pinfunction="NC_14" pintype="no_connect"/>
+    </net>
+    <net code="65" name="unconnected-(U4-NC-Pad15)" class="Default">
+      <node ref="U4" pin="15" pinfunction="NC_15" pintype="no_connect"/>
+    </net>
+    <net code="66" name="unconnected-(U4-NC-Pad16)" class="Default">
+      <node ref="U4" pin="16" pinfunction="NC_16" pintype="no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(U4-NC-Pad17)" class="Default">
+      <node ref="U4" pin="17" pinfunction="NC_17" pintype="no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(U4-RESV-Pad19)" class="Default">
+      <node ref="U4" pin="19" pinfunction="RESV_19" pintype="no_connect"/>
+    </net>
+    <net code="69" name="unconnected-(U4-RESV-Pad21)" class="Default">
+      <node ref="U4" pin="21" pinfunction="RESV_21" pintype="no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(U4-RESV-Pad22)" class="Default">
+      <node ref="U4" pin="22" pinfunction="RESV_22" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

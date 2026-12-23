@@ -1,0 +1,15 @@
+﻿D:/KiCad/bin/kicad-cli.exe : 14:29:35: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is 
+denied.)
+At line:3 char:27
++ ... ardware/v2; D:/KiCad/bin/kicad-cli.exe pcb export step --subst-models ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (14:29:35: Error...ess is denied.):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+14:29:35: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file 
+specified.)
+Could not add 3D model for U4.
+File not found: ${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.6mm.step
+STEP file 'NOVA.step' created.
+
+Export time 35.056 s

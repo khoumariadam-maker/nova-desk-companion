@@ -1,0 +1,248 @@
+{
+  "analysis": {
+    "board_mounts_mm": [
+      [
+        -26.0,
+        -9.0
+      ],
+      [
+        -26.0,
+        43.0
+      ],
+      [
+        26.0,
+        -9.0
+      ],
+      [
+        26.0,
+        43.0
+      ]
+    ],
+    "pcb_headroom_mm": 19.0,
+    "pcb_rear_gap_mm": 0.6,
+    "pan_stop_deg": 46.15,
+    "tilt_stop_deg": 25.16,
+    "tilt_min_gap_mm": 3.379,
+    "tilt_samples": 401,
+    "cable_circle_checks": 5152,
+    "pan_radius_mm": 26,
+    "cable_radius_mm": 3,
+    "modeled_head_g": 112.16,
+    "modeled_total_without_plinth_g": 275.28,
+    "assumed_max_z_cg_mm": 56.95,
+    "assumed_min_support_margin_mm": 20.54,
+    "static_tip_angle_deg": 19.84,
+    "tilt_static_kgf_cm": 0.112,
+    "pan_inertia_torque_Nm": 0.00428
+  },
+  "solids": {
+    "base": {
+      "triangles": 4316,
+      "volume_mm3": 49157.71,
+      "bounds_mm": [
+        [
+          -45.0,
+          -50.0,
+          0.0
+        ],
+        [
+          45.0,
+          50.0,
+          31.6
+        ]
+      ]
+    },
+    "deck": {
+      "triangles": 1336,
+      "volume_mm3": 18731.87,
+      "bounds_mm": [
+        [
+          -45.0,
+          -50.0,
+          31.6
+        ],
+        [
+          45.0,
+          50.0,
+          34.0
+        ]
+      ]
+    },
+    "pan_saddle": {
+      "triangles": 960,
+      "volume_mm3": 775.04,
+      "bounds_mm": [
+        [
+          -15.5,
+          -30.0,
+          22.0
+        ],
+        [
+          26.5,
+          -14.0,
+          24.4
+        ]
+      ]
+    },
+    "cell_plinth": {
+      "triangles": 1804,
+      "volume_mm3": 31913.95,
+      "bounds_mm": [
+        [
+          -45.0,
+          -50.0,
+          -14.0
+        ],
+        [
+          45.0,
+          50.0,
+          0.0
+        ]
+      ]
+    },
+    "beam": {
+      "triangles": 1040,
+      "volume_mm3": 8413.12,
+      "bounds_mm": [
+        [
+          -45.0,
+          -32.0,
+          39.0
+        ],
+        [
+          45.0,
+          -12.0,
+          44.0
+        ]
+      ]
+    },
+    "left": {
+      "triangles": 656,
+      "volume_mm3": 5485.15,
+      "bounds_mm": [
+        [
+          -50.0,
+          -33.0,
+          39.0
+        ],
+        [
+          -45.0,
+          -11.0,
+          97.0
+        ]
+      ]
+    },
+    "right": {
+      "triangles": 684,
+      "volume_mm3": 5837.09,
+      "bounds_mm": [
+        [
+          45.0,
+          -33.0,
+          39.0
+        ],
+        [
+          50.0,
+          -11.0,
+          97.0
+        ]
+      ]
+    },
+    "idler": {
+      "triangles": 224,
+      "volume_mm3": 413.09,
+      "bounds_mm": [
+        [
+          -50.0,
+          -27.0,
+          81.0
+        ],
+        [
+          -39.6,
+          -17.0,
+          91.0
+        ]
+      ]
+    },
+    "head": {
+      "triangles": 2564,
+      "volume_mm3": 45601.41,
+      "bounds_mm": [
+        [
+          -43.0,
+          -44.6,
+          54.0
+        ],
+        [
+          43.0,
+          3.0,
+          118.0
+        ]
+      ]
+    },
+    "mask": {
+      "triangles": 1860,
+      "volume_mm3": 11615.36,
+      "bounds_mm": [
+        [
+          -43.0,
+          -47.0,
+          54.0
+        ],
+        [
+          43.0,
+          -44.6,
+          118.0
+        ]
+      ]
+    },
+    "upper": {
+      "triangles": 356,
+      "volume_mm3": 377.84,
+      "bounds_mm": [
+        [
+          -20.0,
+          -38.6,
+          94.5
+        ],
+        [
+          20.0,
+          -36.6,
+          99.5
+        ]
+      ]
+    },
+    "lower": {
+      "triangles": 356,
+      "volume_mm3": 377.84,
+      "bounds_mm": [
+        [
+          -20.0,
+          -38.6,
+          72.5
+        ],
+        [
+          20.0,
+          -36.6,
+          77.5
+        ]
+      ]
+    },
+    "camera": {
+      "triangles": 356,
+      "volume_mm3": 217.84,
+      "bounds_mm": [
+        [
+          -12.0,
+          -34.6,
+          105.5
+        ],
+        [
+          12.0,
+          -32.6,
+          110.5
+        ]
+      ]
+    }
+  }
+}

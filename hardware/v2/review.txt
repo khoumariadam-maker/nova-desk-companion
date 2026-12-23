@@ -1,0 +1,13 @@
+D:/KiCad/bin/kicad-cli.exe pcb drc --schematic-parity --output C:\Users\<user>\AppData\Local\Temp\NOVA-B-38rlixya\review.txt C:\Users\<user>\AppData\Local\Temp\NOVA-B-38rlixya\NOVA.kicad_pcb
+14:28:06: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+14:28:06: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+Found 2 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to C:\Users\<user>/AppData/Local/Temp/NOVA-B-38rlixya/review.txt
+
+d767b94d54c37482ba5a9cc098a514185d939f782ad60afbe5e5e29a6fe3d70e  NOVA.kicad_sch
+dd53c8630d20cf6d16d8417001ff8effd53fc3ecb8a5b9ed8953ac4507e64483  NOVA.kicad_pcb
+df9bc76dc9ebaaa4181675e846258a0d26bcb1f4a0579bed7d5ba908fe159b87  NOVA.kicad_pro
+27936af40784b397587b7b6c0d07c1d09e3c9b5fe6c168360f4356096e8a5a58  NOVA.kicad_sym
+191f2f9f44bde6304d0c36745893579be0fa053474965c64a88352000255b78a  sym-lib-table

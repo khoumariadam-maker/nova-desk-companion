@@ -1,0 +1,34 @@
+** Drc report for NOVA.kicad_pcb **
+** Created on 2026-12-20T14:23:00 **
+** Report includes: Errors, Warnings **
+
+** Found 2 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 126.0000 mm): Segment on Edge.Cuts
+    @(93.7800 mm, 85.8000 mm): Segment of U1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 126.0000 mm): Segment on Edge.Cuts
+    @(93.7800 mm, 104.2000 mm): Segment of U1 on F.Silkscreen
+
+** Found 2 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.0000 mm, 70.0000 mm): Zone [GND] on B.Cu, priority 0
+    @(100.0000 mm, 70.0000 mm): Zone [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.0000 mm, 70.0000 mm): Zone [GND] on B.Cu, priority 0
+    @(100.0000 mm, 70.0000 mm): Zone [GND] on B.Cu, priority 0
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

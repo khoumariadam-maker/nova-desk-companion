@@ -1,0 +1,19 @@
+{
+  "thresholds": {
+    "debounceMs": 35, "longPressMs": 1200, "repeatMs": 1500, "angerCount": 3,
+    "sleepyMs": 45000, "sleepMs": 90000, "shakeG": 1.8, "shockG": 1.4,
+    "tiltG": 0.35, "coldC": 16, "hotC": 30, "dryRH": 25, "wetRH": 75
+  },
+  "emotions": {
+    "IDLE":      {"rgb": [255, 92, 119], "durationMs": 0,    "hz": 0},
+    "HAPPY":     {"rgb": [255, 109, 170],"durationMs": 3200, "hz": 880},
+    "SAD":       {"rgb": [78, 143, 255], "durationMs": 0,    "hz": 330},
+    "ANGRY":     {"rgb": [255, 39, 25],  "durationMs": 4000, "hz": 196},
+    "SLEEPY":    {"rgb": [124, 91, 216], "durationMs": 0,    "hz": 440},
+    "SLEEPING":  {"rgb": [17, 21, 48],   "durationMs": 0,    "hz": 262},
+    "SURPRISED": {"rgb": [255, 195, 63], "durationMs": 1800, "hz": 1319},
+    "DIZZY":     {"rgb": [169, 84, 255], "durationMs": 4500, "hz": 587},
+    "CURIOUS":   {"rgb": [51, 219, 209], "durationMs": 2200, "hz": 698},
+    "EXCITED":   {"rgb": [255, 131, 45], "durationMs": 3500, "hz": 1047}
+  }
+}

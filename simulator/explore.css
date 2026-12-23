@@ -1,0 +1,41 @@
+.bar{justify-content:space-between;padding:var(--pad);gap:15px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.bar h2{font-size:20px}.bar p,.detail p{color:var(--gray);margin:8px 0 0}
+.secondary{min-height:calc(100dvh - 72px - 2 * var(--gap));display:flex;flex-direction:column}
+.toolbar{flex-wrap:wrap;gap:8px}.toolbar input{width:185px}
+.scroll{overflow:auto;max-height:calc(100dvh - 218px)}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:13px}
+td,th{padding:13px var(--pad);border-bottom:1px solid var(--line);min-width:95px}
+th{position:sticky;top:0;background:#20242a;color:#b9c0ca;font-weight:600}
+tr:hover{background:#ffffff05}
+td .link,tr.active{color:var(--lime)}
+tr.active{background:#bbff7010}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(335px,100%),1fr));gap:var(--gap);padding:var(--pad);flex:1}
+article{padding:var(--pad);background:#111318;border-radius:10px;display:flex;flex-direction:column}
+article strong{font:26px var(--mono);margin-bottom:20px}
+article canvas{width:100%;background:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:10% 20%;margin:auto}
+#ref{width:100px}
+.boardbody{display:flex;flex:1}
+.drawing{position:relative;overflow:hidden;touch-action:none;display:grid;place-items:center;flex:1;min-height:460px;background-color:#111419;cursor:grab;user-select:none}
+.drawing:active{cursor:grabbing}
+.art{position:absolute;width:96%;height:96%;object-fit:contain}
+.art g{cursor:pointer}.art g:hover{filter:brightness(1.7)}
+#schematic .drawing{background:#f8f9f9}
+.zoom{display:flex;gap:6px;position:absolute;bottom:18px;left:18px}
+.detail{padding:var(--pad);width:310px;border-left:1px solid var(--line);overflow-wrap:anywhere}
+.detail label{justify-content:space-between;padding:9px 0}
+.detail a{display:block;margin:15px 0}.detail h3{margin-top:22px}
+.tags{display:flex;flex-wrap:wrap;margin-top:15px;gap:6px}
+.tags button{padding:5px 8px;font:12px var(--mono)}
+.openCAD{margin-top:18px;width:100%}
+dialog{padding:0;width:min(94vw,1120px);height:92dvh;border-radius:14px;background:#191c21;border:1px solid var(--line)}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:#000b}
+dialog .drawing{min-height:0}
+dialog .bar{padding:12px 16px}
+@media(min-width:1190px){.metrics{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:780px){.boardbody{flex-direction:column}.detail{width:100%}.toolbar{font-size:12px}.drawing{min-height:390px}th,td{padding:10px}.bar p{font-size:13px}.toolbar button,.toolbar input,.toolbar select{padding:8px}.toolbar input{width:145px}}
+@media(max-width:690px){nav button:not(.on){font-size:0;gap:0;padding:0 3px}nav{gap:5px}}
+#face{will-change:transform;filter:none;background:radial-gradient(ellipse 17% 44% at 30% 50%,#6beaff42,transparent),radial-gradient(ellipse 17% 44% at 70% 50%,#6beaff42,transparent)}
+.loader #face{background:none}
+#choices button.on canvas{filter:brightness(0) saturate(100%) invert(87%) sepia(72%) saturate(460%) hue-rotate(25deg)}
+#choices button canvas{width:77%}

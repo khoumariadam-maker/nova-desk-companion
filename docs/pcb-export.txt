@@ -1,0 +1,375 @@
+D:/KiCad/bin/kicad-cli.exe pcb export drill --format excellon --excellon-separate-th --output hardware/manufacturing/DRAFT/ hardware/kicad/NOVA.kicad_pcb 00:58:03: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+00:58:03: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+Created file 'hardware\manufacturing\DRAFT\NOVA-PTH.drl'
+Created file 'hardware\manufacturing\DRAFT\NOVA-NPTH.drl'
+Done.
+ Exit 0
+D:/KiCad/bin/kicad-cli.exe pcb export gerbers --output hardware/manufacturing/DRAFT/ --no-protel-ext --subtract-soldermask --layers F.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,F.Paste,B.Paste,Edge.Cuts hardware/kicad/NOVA.kicad_pcb 00:58:03: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+00:58:03: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+Plotted to 'hardware\manufacturing\DRAFT\NOVA-F_Cu.gbr'.
+Plotted to 'hardware\manufacturing\DRAFT\NOVA-B_Cu.gbr'.
+Plotted to 'hardware\manufacturing\DRAFT\NOVA-F_Paste.gbr'.
+Plotted to 'hardware\manufacturing\DRAFT\NOVA-B_Paste.gbr'.
+Plotted to 'hardware\manufacturing\DRAFT\NOVA-F_Silkscreen.gbr'.
+Plotted to 'hardware\manufacturing\DRAFT\NOVA-B_Silkscreen.gbr'.
+Plotted to 'hardware\manufacturing\DRAFT\NOVA-F_Mask.gbr'.
+Plotted to 'hardware\manufacturing\DRAFT\NOVA-B_Mask.gbr'.
+Plotted to 'hardware\manufacturing\DRAFT\NOVA-Edge_Cuts.gbr'.
+ Exit 0
+D:/KiCad/bin/kicad-cli.exe pcb export pos --format csv --units mm --side both --smd-only --output hardware/manufacturing/DRAFT/placement.csv hardware/kicad/NOVA.kicad_pcb 00:58:23: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+00:58:23: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+Wrote position data to 'hardware\manufacturing\DRAFT\placement.csv'.
+ Exit 0
+D:/KiCad/bin/kicad-cli.exe pcb export svg --mode-single --page-size-mode 2 --exclude-drawing-sheet --layers F.Mask,F.Silkscreen,Edge.Cuts --output hardware/previews/pcb-front.svg hardware/kicad/NOVA.kicad_pcb 00:58:28: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+00:58:28: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+Plotted to 'hardware\previews\pcb-front.svg'.
+Done.
+ Exit 0
+D:/KiCad/bin/kicad-cli.exe pcb export svg --mode-single --page-size-mode 2 --exclude-drawing-sheet --layers F.Cu,Edge.Cuts --output hardware/previews/pcb-front-copper.svg hardware/kicad/NOVA.kicad_pcb 00:58:32: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+00:58:32: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+Plotted to 'hardware\previews\pcb-front-copper.svg'.
+Done.
+ Exit 0
+D:/KiCad/bin/kicad-cli.exe pcb export svg --mode-single --page-size-mode 2 --exclude-drawing-sheet --layers F.Fab,Edge.Cuts --output hardware/previews/pcb-front-assembly.svg hardware/kicad/NOVA.kicad_pcb 00:58:40: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+00:58:40: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+Plotted to 'hardware\previews\pcb-front-assembly.svg'.
+Done.
+ Exit 0
+D:/KiCad/bin/kicad-cli.exe pcb export svg --mode-single --page-size-mode 2 --exclude-drawing-sheet --layers B.Mask,B.Silkscreen,Edge.Cuts --mirror --output hardware/previews/pcb-back.svg hardware/kicad/NOVA.kicad_pcb 00:58:48: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+00:58:48: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+Plotted to 'hardware\previews\pcb-back.svg'.
+Done.
+ Exit 0
+D:/KiCad/bin/kicad-cli.exe pcb export svg --mode-single --page-size-mode 2 --exclude-drawing-sheet --layers B.Cu,Edge.Cuts --mirror --output hardware/previews/pcb-back-copper.svg hardware/kicad/NOVA.kicad_pcb 00:58:54: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+00:58:54: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+Plotted to 'hardware\previews\pcb-back-copper.svg'.
+Done.
+ Exit 0
+D:/KiCad/bin/kicad-cli.exe pcb export svg --mode-single --page-size-mode 2 --exclude-drawing-sheet --layers B.Fab,Edge.Cuts --mirror --output hardware/previews/pcb-back-assembly.svg hardware/kicad/NOVA.kicad_pcb 00:59:01: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+00:59:01: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+Plotted to 'hardware\previews\pcb-back-assembly.svg'.
+Done.
+ Exit 0
+D:/KiCad/bin/kicad-cli.exe pcb drc --schematic-parity --output docs/pcb-parity.txt hardware/kicad/NOVA.kicad_pcb 00:58:02: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+00:58:02: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+Found 4 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to docs/pcb-parity.txt
+ Exit 0
+D:/KiCad/bin/kicad-cli.exe pcb render --side bottom --use-board-stackup-colors --rotate -25,10,10 --width 1200 --height 1100 --quality basic --output hardware/previews/pcb-back-3d.png hardware/kicad/NOVA.kicad_pcb 00:59:14: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+00:59:14: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+12:59:17 AM: Error: Directory 'C:\Users\<user>\AppData\Roaming\kicad\10.0\3d' couldn't be created (error 5: Access is denied.)
+Loading…
+Build board outline
+
+Create layers
+Create tracks and vias
+Create zones
+Build Tech layers
+Build Tech layer 11
+Build Tech layer 9
+Build Tech layer 15
+Build Tech layer 13
+Build Tech layer 7
+Build Tech layer 5
+Build Tech layer 3
+Build Tech layer 1
+Build Tech layer 17
+Build Tech layer 19
+Build Tech layer 21
+Build Tech layer 23
+Build Tech layer 39
+Build Tech layer 41
+Build Tech layer 43
+Build Tech layer 45
+Build Tech layer 47
+Build Tech layer 49
+Build Tech layer 51
+Build Tech layer 53
+Build Tech layer 55
+Build Tech layer 57
+Build Tech layer 59
+Build Tech layer 61
+Build Tech layer 63
+Build Tech layer 65
+Build Tech layer 67
+Build Tech layer 69
+Build Tech layer 71
+Build Tech layer 73
+Build Tech layer 75
+Build Tech layer 77
+Build Tech layer 79
+Build Tech layer 81
+Build Tech layer 83
+Build Tech layer 85
+Build Tech layer 87
+Build Tech layer 89
+Build Tech layer 91
+Build Tech layer 93
+Build Tech layer 95
+Build Tech layer 97
+Build Tech layer 99
+Build Tech layer 101
+Build Tech layer 103
+Build Tech layer 105
+Build Tech layer 107
+Build Tech layer 109
+Build Tech layer 111
+Build Tech layer 113
+Build Tech layer 115
+Build Tech layer 117
+Build Tech layer 119
+Build Tech layer 121
+Build Tech layer 123
+Build Tech layer 125
+Build Tech layer 127
+Simplifying copper layer polygons
+Calculating plated copper
+Simplify holes contours
+Build BVH for holes and vias
+Load Raytracing: board
+Load Raytracing: layers
+Loading 3D models...
+Reload time 1.593 s
+Rendering: 4 
+Rendering: 4 
+Rendering: 5 
+Rendering: 6 
+Rendering: 7 
+Rendering: 9 
+Rendering: 10 
+Rendering: 11 
+Rendering: 12 
+Rendering: 13 
+Rendering: 14 
+Rendering: 15 
+Rendering: 15 
+Rendering: 16 
+Rendering: 17 
+Rendering: 17 
+Rendering: 18 
+Rendering: 20 
+Rendering: 23 
+Rendering: 23 
+Rendering: 24 
+Rendering: 25 
+Rendering: 26 
+Rendering: 27 
+Rendering: 28 
+Rendering: 28 
+Rendering: 29 
+Rendering: 29 
+Rendering: 30 
+Rendering: 31 
+Rendering: 31 
+Rendering: 32 
+Rendering: 33 
+Rendering: 34 
+Rendering: 35 
+Rendering: 36 
+Rendering: 37 
+Rendering: 37 
+Rendering: 38 
+Rendering: 39 
+Rendering: 39 
+Rendering: 40 
+Rendering: 41 
+Rendering: 42 
+Rendering: 43 
+Rendering: 43 
+Rendering: 44 
+Rendering: 44 
+Rendering: 45 
+Rendering: 46 
+Rendering: 47 
+Rendering: 47 
+Rendering: 48 
+Rendering: 49 
+Rendering: 50 
+Rendering: 51 
+Rendering: 52 
+Rendering: 53 
+Rendering: 54 
+Rendering: 55 
+Rendering: 58 
+Rendering: 60 
+Rendering: 61 
+Rendering: 62 
+Rendering: 64 
+Rendering: 65 
+Rendering: 66 
+Rendering: 67 
+Rendering: 68 
+Rendering: 68 
+Rendering: 70 
+Rendering: 70 
+Rendering: 71 
+Rendering: 72 
+Rendering: 73 
+Rendering: 74 
+Rendering: 75 
+Rendering: 76 
+Rendering: 80 
+Rendering: 81 
+Rendering: 82 
+Rendering: 84 
+Rendering: 85 
+Rendering: 90 
+ Exit 4294967295
+D:/KiCad/bin/kicad-cli.exe pcb render --side top --use-board-stackup-colors --rotate -25,10,10 --width 1200 --height 1100 --quality basic --output hardware/previews/pcb-front-3d.png hardware/kicad/NOVA.kicad_pcb 00:59:10: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+00:59:10: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 2: The system cannot find the file specified.)
+12:59:22 AM: Error: Directory 'C:\Users\<user>\AppData\Roaming\kicad\10.0\3d' couldn't be created (error 5: Access is denied.)
+Loading…
+Build board outline
+
+Create layers
+Create tracks and vias
+Create zones
+Build Tech layers
+Build Tech layer 11
+Build Tech layer 9
+Build Tech layer 15
+Build Tech layer 13
+Build Tech layer 7
+Build Tech layer 5
+Build Tech layer 3
+Build Tech layer 1
+Build Tech layer 17
+Build Tech layer 19
+Build Tech layer 21
+Build Tech layer 23
+Build Tech layer 39
+Build Tech layer 41
+Build Tech layer 43
+Build Tech layer 45
+Build Tech layer 47
+Build Tech layer 49
+Build Tech layer 51
+Build Tech layer 53
+Build Tech layer 55
+Build Tech layer 57
+Build Tech layer 59
+Build Tech layer 61
+Build Tech layer 63
+Build Tech layer 65
+Build Tech layer 67
+Build Tech layer 69
+Build Tech layer 71
+Build Tech layer 73
+Build Tech layer 75
+Build Tech layer 77
+Build Tech layer 79
+Build Tech layer 81
+Build Tech layer 83
+Build Tech layer 85
+Build Tech layer 87
+Build Tech layer 89
+Build Tech layer 91
+Build Tech layer 93
+Build Tech layer 95
+Build Tech layer 97
+Build Tech layer 99
+Build Tech layer 101
+Build Tech layer 103
+Build Tech layer 105
+Build Tech layer 107
+Build Tech layer 109
+Build Tech layer 111
+Build Tech layer 113
+Build Tech layer 115
+Build Tech layer 117
+Build Tech layer 119
+Build Tech layer 121
+Build Tech layer 123
+Build Tech layer 125
+Build Tech layer 127
+Simplifying copper layer polygons
+Calculating plated copper
+Simplify holes contours
+Build BVH for holes and vias
+Load Raytracing: board
+Load Raytracing: layers
+Loading 3D models...
+Reload time 1.913 s
+Rendering: 2 
+Rendering: 2 
+Rendering: 3 
+Rendering: 6 
+Rendering: 8 
+Rendering: 9 
+Rendering: 10 
+Rendering: 11 
+Rendering: 12 
+Rendering: 12 
+Rendering: 13 
+Rendering: 14 
+Rendering: 15 
+Rendering: 16 
+Rendering: 16 
+Rendering: 17 
+Rendering: 18 
+Rendering: 19 
+Rendering: 20 
+Rendering: 21 
+Rendering: 22 
+Rendering: 23 
+Rendering: 23 
+Rendering: 24 
+Rendering: 24 
+Rendering: 24 
+Rendering: 25 
+Rendering: 25 
+Rendering: 27 
+Rendering: 29 
+Rendering: 29 
+Rendering: 30 
+Rendering: 31 
+Rendering: 32 
+Rendering: 33 
+Rendering: 33 
+Rendering: 34 
+Rendering: 35 
+Rendering: 35 
+Rendering: 36 
+Rendering: 37 
+Rendering: 38 
+Rendering: 38 
+Rendering: 39 
+Rendering: 40 
+Rendering: 41 
+Rendering: 42 
+Rendering: 42 
+Rendering: 43 
+Rendering: 44 
+Rendering: 45 
+Rendering: 45 
+Rendering: 46 
+Rendering: 47 
+Rendering: 48 
+Rendering: 49 
+Rendering: 50 
+Rendering: 51 
+Rendering: 52 
+Rendering: 54 
+Rendering: 55 
+Rendering: 56 
+Rendering: 57 
+Rendering: 58 
+Rendering: 59 
+Rendering: 60 
+Rendering: 61 
+Rendering: 62 
+Rendering: 63 
+Rendering: 64 
+Rendering: 65 
+Rendering: 66 
+Rendering: 67 
+Rendering: 68 
+Rendering: 68 
+Rendering: 69 
+Rendering: 69 
+Rendering: 70 
+Rendering: 71 
+Rendering: 72 
+ Exit 4294967295

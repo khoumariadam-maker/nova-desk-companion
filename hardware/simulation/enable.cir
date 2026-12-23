@@ -1,0 +1,12 @@
+NOVA R5 C5 enable release with an idealized 3V3 supply and reset switch
+Vcc vcc 0 PWL(0 0 10u 3.3)
+R5 vcc en 10k
+C5 en 0 1u
+Vpress key 0 PULSE(0 3.3 50m 1u 1u 10m 200m)
+Sreset en 0 key 0 mechanical
+.model mechanical SW(Ron=2 Roff=1e10 Vt=1.65 Vh=0.1)
+.tran 10u 110m
+.meas tran t63 WHEN v(en)=2.085998 RISE=1
+.meas tran vheld FIND v(en) AT=55m
+.meas tran trelease WHEN v(en)=2.085998 RISE=2
+.end
